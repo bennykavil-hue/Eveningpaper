@@ -1,0 +1,1224 @@
+{
+  "settings": {
+    "publicationDate": "2026-11-29",
+    "defaultLanguage": "ml",
+    "malayalamDate": {
+      "ml": "വൃശ്ചികം 21, 1202",
+      "en": "Thulam 118, 1202"
+    },
+    "hijriDate": {
+      "ml": "19 ജമാദുൽ അവ്വൽ - ജമാദുല്‍ ആഖിര്‍ 1448",
+      "en": ""
+    },
+    "volume": 3,
+    "issue": 524,
+    "edition": {
+      "ml": "നാടിന്‍റെ സ്പന്ദനം.. ",
+      "en": "Evening Edition"
+    },
+    "specialDay": {
+      "ml": "",
+      "en": ""
+    },
+    "footerNotice": {
+      "ml": "അബോക്കസ് ഇന്റലിമാക് പ്രസിദ്ധീകരണം. നിങ്ങളുടെ അഭിപ്രായങ്ങൾ 9745397722 എന്ന നമ്പരിലേക്ക് വാട്ട്സ് ആപ്പ് ചെയ്യുക.",
+      "en": "For feedback and suggestions, WhatsApp 9745397722."
+    },
+    "copyright": {
+      "ml": "എല്ലാ അവകാശങ്ങളും സംരക്ഷിതം",
+      "en": "All Rights Reserved"
+    },
+    "navigationSections": [
+      {
+        "id": "kerala",
+        "category": "കേരളം"
+      },
+      {
+        "id": "news",
+        "category": "ന്യൂസ്"
+      },
+
+      {
+        "id": "weather",
+        "category": "കാലാവസ്ഥ"
+      },
+
+      {
+        "id": "local",
+        "category": "പ്രാദേശികം"
+      },
+      {
+        "id": "india",
+        "category": "ഇന്ത്യ"
+      },
+      {
+        "id": "world",
+        "category": "ലോകം"
+      },
+      {
+        "id": "employment",
+        "category": "തൊഴിലവസരം"
+      },
+      {
+        "id": "cartoon",
+        "category": "കാര്‍ട്ടൂണ്‍ കോര്‍ണര്‍"
+      },
+      {
+        "id": "GK",
+        "category": "പൊതുവിജ്ഞാനം"
+      },
+      {
+        "id": "sports",
+        "category": "കായികം"
+      },
+      {
+        "id": "crime",
+        "category": "കുറ്റകൃത്യം"
+      },
+      {
+        "id": "technology",
+        "category": "ടെക്നോളജി"
+      },
+      {
+        "id": "business",
+        "category": "ബിസിനസ്"
+      },
+      {
+        "id": "gret",
+        "category": "ആശംസകള്‍"
+      },
+
+      {
+        "id": "obit",
+        "category": "നിര്യാതനായി"
+      }
+    ]
+  },
+  "labels": {
+    "ml": {
+      "breaking": "BREAKING"
+    },
+    "en": {
+      "breaking": "BREAKING"
+    }
+  },
+  "branding": {
+    "name": {
+      "ml": "സായാഹ്ന വാർത്ത.",
+      "en": "Evening News"
+    },
+    "tagline": {
+      "ml": "നമ്മുടെ നാടിന്റെ ഇന്നത്തെ പ്രധാന വാർത്തകൾ",
+      "en": "Today's important news"
+    },
+    "motto": {
+      "ml": "A better world begins with compassion, unity and respect for every human being.",
+      "en": ""
+    }
+  },
+  "navigation": [
+    {
+      "label": {
+        "ml": "കഴിഞ്ഞപതിപ്പുകള്‍",
+        "en": "last Editions"
+      },
+      "link": "https://bennykavil-hue.github.io/Eveningpaper/"
+    },
+    {
+      "label": {
+        "ml": "ഇന്നത്തെ ടിപ്പ്",
+        "en": "Knoweldgetip"
+      },
+      "link": "#knowledgeTipSection"
+    },
+    {
+        "label": {
+        "ml": "വാര്‍ത്ത ഉറവിടം",
+        "en": "news"
+      },
+      "link": "#news"
+    },
+    
+     {
+        "label": {
+        "ml": "കാലാവസ്ഥ",
+        "en": "weather"
+      },
+      "link": "#weather"
+    },
+ 
+    {
+      "label": {
+        "ml": "കേരളം",
+        "en": "Kerala"
+      },
+      "link": "#kerala"
+    },
+    {
+      "label": {
+        "ml": "പ്രാദേശികം",
+        "en": "Local"
+      },
+      "link": "#local"
+    },
+    {
+      "label": {
+        "ml": "ഇന്ത്യ",
+        "en": "India"
+      },
+      "link": "#india"
+    },
+    {
+      "label": {
+        "ml": "കാർട്ടൂൺ",
+        "en": "cartoon"
+      },
+      "link": "#cartoon"
+    },
+    {
+      "label": {
+        "ml": "തൊഴിലവസരം",
+        "en": "employment"
+      },
+      "link": "#employment"
+    },
+    {
+      "label": {
+        "ml": "ലോകം",
+        "en": "World"
+      },
+      "link": "#world"
+    },
+    {
+      "label": {
+        "ml": "കുറ്റകൃത്യം",
+        "en": "crime"
+      },
+      "link": "#crime"
+    },
+    {
+      "label": {
+        "ml": "ടെക്നോളജി",
+        "en": "technology"
+      },
+      "link": "#technology"
+    },
+    {
+      "label": {
+        "ml": "കായികം",
+        "en": "sports"
+      },
+      "link": "#sports"
+    },
+    {
+      "label": {
+        "ml": "പൊതുവിജ്ഞാനം",
+        "en": "GK"
+      },
+      "link": "#GK"
+    },
+    {
+      "label": {
+        "ml": "ബിസിനസ്",
+        "en": "Business"
+      },
+      "link": "#business"
+    },
+    {
+      "label": {
+        "ml": "ആശംസകള്‍",
+        "en": "Greetings"
+      },
+      "link": "#gret"
+    },
+    {
+      "label": {
+        "ml": "നിര്യാതനായി",
+        "en": "obit"
+      },
+      "link": "#obit"
+    }
+  ],
+  "breakingNews": [
+    {
+      "title": {
+        "ml": "ആർ.എ.സി. ടിക്കറ്റ് യാത്രയ്ക്ക് തൊട്ടുമുൻപ് റദ്ദായി; റെയിൽവേയ്ക്ക് 25,000 പിഴ",
+        "en": ""
+      }
+    }
+  ],
+  "columnTitles": {
+    "ml": [
+      "പ്രധാന വാർത്തകൾ",
+      "വാർത്തകൾ",
+      "കേരളം • ഇന്ത്യ • ലോകം"
+    ],
+    "en": [
+      "Main News",
+      "News",
+      "Kerala • India • World"
+    ]
+  },
+  "news": [
+    {
+      "id": "001",
+      "type": "lead",
+      "order": 1,
+      "category": {
+        "ml": "പ്രധാന വാർത്ത",
+        "en": "Top Story"
+      },
+      "title": {
+        "ml": "ഡീലിമിറ്റേഷൻ ബിൽ: സ്റ്റാലിനെ അനുനയിപ്പിക്കാൻ ഇന്ത്യ സഖ്യം; സോണിയയും രാഹുലും ഉൾപ്പെടെ നേതാക്കൾ ചെന്നൈയിൽ; എംപിമാർക്ക് വിപ്പ് നൽകി DMK",
+        "en": "August 26 Space Day"
+      },
+      "summary": {
+        "ml": "<b>ഡൽഹി/ചെന്നൈ:</b> പാർലമെന്റിൽ വരാനിരിക്കുന്ന മണ്ഡല പുനർനിർണയ (ഡീലിമിറ്റേഷൻ) ബില്ലിൽ ഡി.എം.കെ.യുടെ പിന്തുണ ഉറപ്പാക്കാനും പാർട്ടി അധ്യക്ഷൻ എം.കെ. സ്റ്റാലിനെ അനുനയിപ്പിക്കാനും ഇന്ത്യ സഖ്യം തീവ്രശ്രമം ആരംഭിച്ചു. ഇതിന്റെ ഭാഗമായി രാഹുൽ ഗാന്ധിയുൾപ്പെടെയുള്ള ഇന്ത്യാ സഖ്യനേതാക്കൾ ചെന്നൈയിലെത്തി.&nbsp;സോണിയാ ഗാന്ധി, രാഹുൽ ഗാന്ധി, മല്ലികാർജുൻ ഗാർഗെ, മമതാ ബാനർജി തുടങ്ങിയ മുതിർന്ന നേതാക്കൾ അടങ്ങുന്ന 21 അംഗ സംഘം രണ്ട് പ്രത്യേക വിമാനങ്ങളിലായാണ് ചെന്നൈയിലെത്തിയത്.&nbsp;",
+        "en": ""
+      },
+      "image": " images/lead.jpg",
+      "link": "https://www.mathrubhumi.com/news/india/india-bloc-leaders-sonia-rahul-visit-chennai-mk-stalin-delimitation-bill-support-eefpbvpp"
+    },
+    {
+      "id": "001",
+      "type": "news",
+      "order": 1,
+      "category": {
+        "ml": "കാർട്ടൂൺ",
+        "en": ""
+      },
+      "title": {
+        "ml": "🌍 Special Days Today – 29 November 2026",
+        "en": ""
+      },
+      "summary": {
+       "ml": "<section><h2>1. 33rd Death Anniversary of J. R. D. Tata</h2><p>Remembering Jehangir Ratanji Dadabhoy Tata, one of India's most respected industrialists and aviation pioneers, who passed away on 29 November 1993.</p><ul><li>Founded Tata Airlines, which later became Air India.</li><li>Played a major role in developing Indian industry and aviation.</li><li>Received the Bharat Ratna in 1992.</li></ul></section><section><h2>2. International Day of Solidarity with the Palestinian People</h2><p><strong>(United Nations observance)</strong></p><p>Observed every year on 29 November by the United Nations.</p><p>The day highlights the rights of the Palestinian people and encourages international attention to the question of Palestine. It commemorates the date of the UN General Assembly's 1947 partition resolution.</p></section><section><h2>3. First Sunday of Advent – Christian Observance</h2><p>Today marks the beginning of Advent 2026 in Western Christian churches. Advent is a season of preparation, hope, prayer and spiritual reflection leading up to Christmas.</p></section><section><h2>4. International Shift Worker Sunday</h2><p>An informal annual recognition day celebrated on the last Sunday of November, appreciating people who work in shifts, including healthcare professionals, emergency responders, transport workers and other essential workers.</p></section>",
+       "en": ""
+      },
+      "image": " images/news01.jpg",
+      "link": "https://www.un.org/observances/list-days-weeks?utm_source=chatgpt.com"
+    },
+        {
+      "id": "906",
+      "type": "news",
+      "order": 3,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "കുറഞ്ഞ ചിലവില്‍ സായാഹ്ന പത്രത്തില്‍ പരസ്യം ചെയ്യു.",
+        "en": ""
+      },
+      "summary": {
+        "ml": "കുറഞ്ഞ ചിലവില്‍ സായാഹ്ന പത്രത്തിലൂടെ നിങ്ങളുടെ സേവനങ്ങള്‍, ബിസിനസ്, ആഘോഷങ്ങള്‍, അറിയിപ്പുകള്‍,.......പരസ്യം ചെയ്യുവാനുള്ള സാഹചര്യം.",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/advt1.jpg",
+      "link": "https://wa.me/919745397722?text= encodeURIComponent('We will Help you. Semd your requiest here., ')"
+    },
+
+    {
+      "id": "2",
+      "type": "news",
+      "order": 3,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "മണ്ഡല പുനർനിർണയ ബിൽ: അനുനയ നീക്കവുമായി ഇന്ത്യാസഖ്യം; സ്റ്റാലിനെയും പവാറിനെയും കാണും",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>ന്യൂഡൽഹി:</b> മണ്ഡല പുനർനിർണയ ബില്ലുമായി കേന്ദ്രസർക്കാർ മുന്നോട്ടുനീങ്ങുമ്പോൾ നിർണായക നീക്കവുമായി ഇന്ത്യാ സഖ്യം. വിഷയത്തിൽ ഇന്ത്യാ സഖ്യത്തിൽ നിന്ന് വിട്ടുനിൽക്കാൻ സാധ്യതയുള്ള ഡിഎംകെയേയും എൻസിപിയേയും അനുനയിപ്പിക്കാനുള്ള ശ്രമത്തിന്‍റെ ഭാഗമായി സോണിയയും ഖർ​ഗെയും ഉൾപ്പെടെയുള്ള നേതാക്കൾ ഇരുപാർട്ടിയുടേയും നേതൃത്വങ്ങളുമായി ചർച്ച നടത്തും.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.deepika.com/national/career/constituency-delimitation-bill/delimitation-bill-india-alliance-initiates-conciliatory-moves-to-meet-stalin-and-pawar-222563"
+    },
+    
+     {
+      "id": "3",
+      "type": "news",
+      "order": 50,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "സ്വകാര്യ സർവകലാശാല ബില്ലിനെ എതിർക്കാൻ എൽഡിഎഫ്; കേരളത്തിന്‍റെ താത്പര്യങ്ങൾക്ക് വിരുദ്ധമെന്ന് പി. രാജീവ്",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം:</b> സ്വകാര്യ സർവകലാശാല ബില്ലിനെ ശക്തമായി എതിർക്കാൻ എൽഡിഎഫ് തീരുമാനം. ബിൽ കേരളത്തിന്‍റെ താത്പര്യങ്ങൾ സംരക്ഷിക്കുന്നില്ലെന്ന് മുൻമന്ത്രി പി. രാജീവ് വിമർശിച്ചു. ബില്ലിൽ സംവരണ വ്യവസ്ഥകൾ കൃത്യമായി ഉറപ്പാക്കണമെന്നും അദ്ദേഹം ആവശ്യപ്പെട്ടു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.mangalam.com/news/detail/883833-keralam-news-details.html"
+    },
+   {
+      "id": "908",
+      "type": "news",
+      "order": 3,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "ശബരിമല വെർച്വൽ 'ക്യൂ' ബുക്കിങ്ങ്.",
+        "en": ""
+      },
+      "summary": {
+        "ml": "വരി നില്‍ക്കേണ്ട, യാത്ര ചെയ്യേണ്ട, അവധി ദിവസങ്ങളില്ല, സമയ നിബന്ധങ്ങളില്ല  ബന്ധപ്പെടുക. <a href='tel:919745397722'><b> 9745397722 </b></a>",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/sabrimala.png",
+      "link": "https://onlineserviceshub.in/"
+    },
+    {
+      "id": "35",
+      "type": "news",
+      "order": 4,
+      "category": {
+        "ml": "ഇന്ത്യ",
+        "en": "india"
+      },
+      "title": {
+        "ml": "കെ. ​സു​ധാ​കര​ന്‍റെ യാ​ത്ര​യി​ൽ അ​നി​ശ്ചി​ത​ത്വം; കാ​ണാ​ൻ അ​നു​വ​ദി​ക്കു​ന്നി​ല്ലെ​ന്ന് മ​ക​ൻ"
+      },
+      "summary": {
+        "ml": "<B>ന്യൂ​ഡ​ൽ​ഹി:</b> മ​ണ്ഡ​ല​പു​ന​ർ​നി​ർ​ണ​യ ബി​ൽ അ​വ​ത​രി​പ്പി​ക്കാ​ൻ മ​ണി​ക്കൂ​റു​ക​ൾ മാ​ത്രം ബാ​ക്കി​നി​ൽ​ക്കെ കോ​ൺ​ഗ്ര​സ് എം​പി കെ. ​സു​ധാ​ക​ര​ന്‍റെ ഡ​ൽ​ഹി യാ​ത്ര​യി​ൽ അ​നി​ശ്ചി​ത​ത്വം. കെ. ​സു​ധാ​ക​ര​ന്‍ എം​പി​യു​ടെ ചി​കി​ത്സ​യി​ൽ ദു​രൂ​ഹ​ത ആ​രോ​പി​ച്ചി​രി​ക്കു​ക​യാ​ണെ് മ​ക​ൻ സം​ജോം​ഗ്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.deepika.com/national/karshakan/k-sudhakaran/uncertainty-over-k-sudhakaran-s-trip-son-alleges-he-is-not-being-allowed-to-meet-him-222568"
+    },
+    
+    {
+      "id": "38",
+      "type": "news",
+      "order": 4,
+      "category": {
+        "ml": "ഇന്ത്യ",
+        "en": "india"
+      },
+      "title": {
+        "ml": "മണ്ഡല പുനർനി‍ർണയ ബിൽ: ഇന്ത്യ സഖ്യത്തിന്  തിരിച്ചടി,​  ഡിഎംകെ  പിന്തുണയിൽ   മാറ്റമില്ല,​ സ്റ്റാലിനുമായുള്ള  കൂടിക്കാഴ്ച പരാജയം"
+      },
+      "summary": {
+        "ml": "<B>ചെന്നൈ:</b> മണ്ഡല പുനർനിർണയ ബില്ലിന് പിന്തുണ പ്രഖ്യാപിച്ച ഡി.എം.കെയെ അനുനയിപ്പിക്കാനുള്ള ഇന്ത്യ സഖ്യ നേതാക്കളുടെ ശ്രമം പരാജയപ്പെട്ടു. പിന്തുണയിൽ മാറ്റമില്ലെന്ന് ഡി.എം.കെ അദ്ധ്യക്ഷൻ എം.കെ. സ്റ്റാലിൻ ഇന്ത്യ സഖ്യ നേതാക്കളെ അറിയിച്ചതായാണ് വിവരം. കോൺഗ്രസ് അദ്ധ്യക്ഷൻ മല്ലികാർജുൻ ഖാർഗെ,​ ലോക്‌സഭാ പ്രതിപക്ഷ നേതാവ് രാഹുൽ ഗാന്ധി,​ സോണിയാ ഗാന്ധി എന്നിവരുടെ നേതൃത്വത്തിലുള്ള സംഘമാണ് സ്റ്റാലിനുമായി കൂടിക്കാഴ്ച നടത്തിയത്. ഒരു മണിക്കൂറോളം കൂടിക്കാഴ്ച നീണ്ടു.  ",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.keralakaumudi.com/news-360/national/national-1831368"
+    },
+    {
+      "id": "36",
+      "type": "news",
+      "order": 4,
+      "category": {
+        "ml": "ഇന്ത്യ",
+        "en": "india"
+      },
+      "title": {
+        "ml": "'നാ​ല് ദി​വ​സം എ​ല്ലാ​വ​രും സ​ഭ​യി​ലു​ണ്ടാ​ക​ണം'; പാ​ർ​ട്ടി എം​പി​മാ​ർ​ക്ക് വി​പ്പ് ന​ൽ​കി കോ​ൺ​ഗ്ര​സ്"
+      },
+      "summary": {
+        "ml": "<b>ന്യൂ​ഡ​ൽ​ഹി:</b> നി​ർ​ണാ​യ​ക​മാ​യ മ​ണ്ഡ​ല പു​ന​ർ​നി​ർ​ണ​യ ബി​ൽ ലോ​ക്സ​ഭ​യി​ൽ അ​വ​ത​രി​പ്പി​ക്കാ​നി​രി​ക്കെ കോ​ൺ​ഗ്ര​സ് എം​പി​മാ​ർ​ക്ക് വി​പ്പ് ന​ൽ​കി. ന​വം​ബ​ർ 30, ഡി​സം​ബ​ർ 1, 2, 3 തീ​യ​തി​ക​ളി​ൽ സ​ഭ​യി​ലു​ണ്ടാ​ക​ണ​മെ​ന്നും പാ​ർ​ട്ടി നി​ല​പാ​ടി​നെ പി​ന്തു​ണ​ക്ക​ണ​ണ​മെ​ന്നും ആ​വ​ശ്യ​പ്പെ​ട്ടാ​ണ് വി​പ്പ് ന​ൽ​കി​യ​ത്. വി​ദേ​ശ​ത്തു​ള്ള എം​പി​മാ​ർ എ​ത്ര​യും വേ​ഗം തി​രി​ച്ചെ​ത്ത​ണ​മെ​ന്നും പാ​ർ​ട്ടി നി​ർ​ദേ​ശി​ച്ചി​രു​ന്നു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.deepika.com/national/politics/congress/everyone-must-be-present-in-the-house-for-four-days-congress-issues-whip-to-party-mps-222571"
+    },
+
+
+     {
+      "id": "36",
+      "type": "news",
+      "order": 40,
+      "category": {
+        "ml": "ഇന്ത്യ",
+        "en": "india"
+      },
+      "title": {
+        "ml": "സു​ധാ​ക​ര​ന്‍റെ ചി​കി​ത്സ​യി​ൽ ബി​ജെ​പി​ക്ക് പ​ങ്കി​ല്ല; കോ​ൺ​ഗ്ര​സ് അ​പ​വാ​ദം പ്ര​ച​രി​പ്പി​ക്കു​ന്നു: രാ​ജീ​വ് ച​ന്ദ്ര​ശേ​ഖ​ർ"
+      },
+      "summary": {
+        "ml": "<b>ന്യൂ​ഡ​ൽ​ഹി:</b> അ​ബു​ബാ​ദി​യി​ലു​ള്ള കെ. ​സു​ധാ​ക​ര​ന്‍റെ ചി​കി​ത്സ​യു​ടെ പി​ന്നി​ൽ ബി​ജെ​പി​യും കേ​ന്ദ്ര ആ​ഭ്യ​ന്ത​ര​മ​ന്ത്രി അ​മി​ത് ഷാ​യും ആ​ണെ​ന്ന ആ​രോ​പ​ണം ത​ള്ളി ബി​ജെ​പി സം​സ്ഥാ​ന അ​ധ്യ​ക്ഷ​ൻ രാ​ജീ​വ് ച​ന്ദ്ര​ശേ​ഖ​ർ എം​എ​ൽ​എ. കോ​ൺ​ഗ്ര​സി​ന്‍റെ അം​ഗ​ങ്ങ​ളെ പാ​ർ​ല​മെ​ന്‍റി​ൽ എ​ത്തി​ക്കേ​ണ്ട​ത് കോ​ൺ​ഗ്ര​സി​ന്‍റെ മാ​ത്രം ഉ​ത്ത​ര​വാ​ദി​ത്വ​മാ​ണെ​ന്നും രാ​ജീ​വ് പ​റ​ഞ്ഞു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.deepika.com/national/politics/rajeev-chandrasekhar/bjp-has-no-role-in-sudhakaran-s-treatment-congress-spreading-slander-rajeev-chandrasekhar-222570"
+    },
+     {
+      "id": "36",
+      "type": "news",
+      "order": 55,
+      "category": {
+        "ml": "ഇന്ത്യ",
+        "en": "india"
+      },
+      "title": {
+        "ml": "മണ്ഡല പുനർനിർണയ ബിൽ: അന്ന് ബില്ല് കത്തിച്ചവർ ഇന്ന് പിന്തുണക്കും: നിലപാടിലുറച്ച് DMK, അനുനയ നീക്കം പാളുന്നു?"
+      },
+      "summary": {
+        "ml": "<b>ലോക്സഭയിൽ</b> മണ്ഡലപുനർനിർണയ ബിൽ അവതരിപ്പിക്കാനിരിക്കെ അതിനിർണായക രാഷ്ട്രീയ നീക്കങ്ങൾക്ക് സാക്ഷ്യം വഹിച്ച് ദേശീയ രാഷ്ട്രീയം. ബില്ലിനെ പിന്തുണയ്ക്കുമെന്ന് പ്രഖ്യാപിച്ച ഡിഎംകെയെ അനുനയിപ്പിക്കാൻ സോണിയാ ഗാന്ധിയുടെ നേതൃത്വത്തിൽ ഇന്ത്യാ സഖ്യം നേതാക്കൾ ഒന്നടങ്കം ചെന്നൈയിലെത്തി. ചാർട്ടേഡ് വിമാനത്തിലാണ് നേതാക്കളുടെ യാത്ര. ബിൽ പാസാക്കാനുള്ള കണക്കൊപ്പിക്കാൻ മറുവശത്ത് സകല തന്ത്രങ്ങളും പയറ്റുകയാണ് ബിജെപി.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.twentyfournews.com/2026/11/29/delimitation-bill-dm-stands-firm-on-its-stance.html#"
+    },
+   
+    {
+      "id": "4",
+      "type": "news",
+      "order": 5,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "ബോസ് വിളിച്ചു,ചികിത്സ തുടരണം എന്ന് ആവശ്യപ്പെട്ടു; കെ സുധാകരന്റെ യാത്ര തടയാൻ ശ്രമം! അമിത് ഷായ്ക്കെതിരെ കുടുംബം"
+      },
+      "summary": {
+        "ml": "<b>ദുബൈയിലുള്ള </b>കെ സുധാകരൻ എംപിയുടെ യാത്ര തടയാൻ ശ്രമമെന്ന ഗുരുതര ആരോപണവുമായികുടുംബം. പിതാവിനെ കാണാൻ ഡോക്ടർ അനുവദിക്കുന്നില്ലെന്നും ബോസ് വിളിച്ചെന്ന് ഡോക്ടർ പറഞ്ഞെന്നുമാണ് മകൻ സൻജോഗ് സുധാകരന്റെ പ്രതികരണം. ദുബൈയിലെ ആശുപത്രിയിൽ ചികിത്സയിൽ കഴിയുകയാണ് കെ സുധാകരൻ.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.twentyfournews.com/2026/11/29/family-makes-serious-allegation-that-there-was-an-attempt-to-obstruct-mp-k-sudhakarans-journey.html"
+    },
+    {
+      "id": "5",
+      "type": "news",
+      "order": 6,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "ഈ വഴി നടന്നാൽ ഉറപ്പായും പാമ്പ് കടിയേൽക്കും, അണലികളുടെ താഴ്‌വരയെന്ന് അറിയപ്പെടുന്ന സ്ഥലം; ഭയന്ന് വിറച്ച് ഒരുഗ്രാമം",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം </b>കഠിനംകുളം മുണ്ടൻചിറ എന്ന സ്ഥലത്ത് നിന്നാണ് വാവാ സുരേഷിന് ഇന്നത്തെ കോൾ എത്തിയത്. രാത്രിയിലാണ് സംഭവം. ചെറിയ ഒരു ഇടവഴി, രണ്ട് വശത്തും ചുവരുകൾ. അതിൽ ഒരു ചുവരിനടിയിലെ മാളത്തിലാണ് പാമ്പ് ഇരിക്കുന്നത്. ചുവർ ചേർന്ന് പോകുന്ന ഒരാൾക്ക് ഉറപ്പായും കടിയേൽക്കും, അങ്ങനെയാണ് പാമ്പ് കിടക്കുന്നത്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.keralakaumudi.com/kerala/snake-master/vava-suresh-viper-snake-rescue-1830697"
+    },
+    {
+      "id": "3",
+      "type": "news",
+      "order": 39,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "കേരളത്തിലെ സംഘടന പ്രശ്നങ്ങളിൽ ഹൈക്കമാൻഡ് ഇടപെടൽ ഉടനില്ല: പ്രവർത്തകർ സംയമനം പാലിക്കണമെന്ന് നിർദേശം",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം: </b>കേരളത്തിലെ സംഘടന പ്രശ്നങ്ങളിൽ ഹൈക്കമാൻഡ് ഇടപെടൽ ഉടൻ ഉണ്ടാകില്ല. നിലവിലെ നേതൃത്വം നൽകുന്ന നിർദേശം എല്ലാവരും പാലിക്കണമെന്നാണ് ഹൈക്കമാൻഡിന്റെ ആഹ്വാനം. വിവാദങ്ങളിൽ അനാവശ്യ പ്രതികരണങ്ങൾ നേതാക്കളും പ്രവർത്തകരും നടത്തരുതെന്നും കെപിസിസി അധ്യക്ഷ ചർച്ചകൾ അവസാനിപ്പിക്കണമെന്നും നിർദേശമുണ്ട്. എല്ലാവരെയും കൂട്ടിയോജിപ്പിച്ച് മുന്നോട്ടു കൊണ്ടുപോകാനും സണ്ണി ജോസഫിന് ഹൈക്കമാൻഡ് നിർദേശം നൽകിയിട്ടുണ്ട്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.twentyfournews.com/2026/11/29/no-immediate-intervention-by-high-command-in-organizational-issues-in-kerala.html"
+    },
+    {
+      "id": "3",
+      "type": "news",
+      "order": 39,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "എംജി സര്‍വകലാശാല പരീക്ഷാഭവനില്‍ നിന്ന് അനുമതിയില്ലാതെ ഫയല്‍ കൊണ്ടുപോയെന്ന പരാതി; വി സിയുടെ ഓഫീസില്‍ നിന്നും ഫയലുകള്‍ തിരിച്ചെത്തിച്ചു",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>കോട്ടയം:</b> എംജി സര്‍വകലാശാല പരീക്ഷാഭവനില്‍ നിന്നും വി സിയുടെ ഓഫീസിലേക്ക് കൊണ്ടുപോയ ഫയലുകള്‍ തിരിച്ചെത്തിച്ചു . ഉന്നത വിദ്യാഭ്യാസ സെക്രട്ടറി അന്വേഷണം നടത്തുന്നതിനിടയാണ് ഫയലുകള്‍ വിസിയുടെ ഓഫീസ് തിരിച്ച് എത്തിച്ചത്. വിഷയത്തില്‍ സിന്‍ഡിക്കേറ്റ് സെനറ്റ് അംഗങ്ങള്‍ പരാതി നല്‍കിയിരുന്നു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.twentyfournews.com/2026/11/29/complaint-that-file-taken-from-mg-university-examination-bhavan-to-vc-office.html"
+    },
+
+    {
+      "id": "31",
+      "type": "news",
+      "order": 7,
+      "category": {
+        "ml": "ഇന്ത്യ",
+        "en": "india"
+      },
+      "title": {
+        "ml": "മണ്ഡലപുനർനിർണയ ബിൽ: DMKയേയും NCPയേയും അനുനയിപ്പിക്കാൻ കോൺ​ഗ്രസ്; സോണിയാ ഗാന്ധിയും മല്ലികാർജുൻ ഖർഗെയും ചെന്നൈയിലേക്ക്",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>ഡൽഹി:</b> പുതിയ മണ്ഡലപുനർനിർണയ ബിൽ നാളെ ലോക്സഭയിൽ എത്താനിരിക്കെ, അതിനിർണായക രാഷ്ട്രീയനീക്കങ്ങൾക്ക് വേദിയായി രാജ്യതലസ്ഥാനം. ബിൽ പാസാക്കാൻ ബിജെപിയും പരാജയപ്പെടുത്താൻ ഇന്ത്യാസഖ്യവും അവസാനവട്ടനീക്കങ്ങളിലാണ്. ബില്ലിനെ പിന്തുണയ്ക്കുമെന്നറിയിച്ച ഡിഎംകെയും എൻ‌സിപിയേയും അനുനയിപ്പിക്കാൻ സോണിയാ ഗാന്ധിയും മല്ലികാർജുൻ ഖർഗെയും നേരിട്ട് കളത്തിലിറങ്ങുകയാണ്. ഇരുവരും ചെന്നൈയിലെത്തി എം കെ സ്റ്റാലിനെയും മുംബൈയിൽ ശരത് പവാറിനെയും കാണും.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.twentyfournews.com/2026/11/29/delimitation-bill-congress-moves-to-placate-dmk-and-ncp.html"
+    },
+    {
+      "id": "31",
+      "type": "news",
+      "order": 57,
+      "category": {
+        "ml": "ഇന്ത്യ",
+        "en": "india"
+      },
+      "title": {
+        "ml": "ഇൻഡ്യ മുന്നണി ചെന്നൈയിലേക്ക്: ഒപ്പം നിൽക്കണമെന്ന് രാഹുൽ; തങ്ങൾ ചതിയന്മാരുടെ കൂട്ടത്തിലല്ലെന്ന് സ്റ്റാലിൻ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>ചെന്നൈ:</b> കേന്ദ്ര സർക്കാരിൻ്റെ മണ്ഡല പുനർനിർണയ ബില്ലിനെച്ചൊല്ലി കോൺഗ്രസ് നേതാവ് രാഹുൽ ഗാന്ധിയും ഡിഎംകെ അധ്യക്ഷൻ എംകെ സ്റ്റാലിനും തമ്മിൽ സമൂഹമാധ്യമമായ എക്സിലൂടെ നിർണ്ണായക ആശയവിനിമയം. ബില്ലിനെ എതിർക്കണമെന്ന് അഭ്യർത്ഥിച്ച് താനും ഇൻഡ്യ മുന്നണിയിലെ മുതിർന്ന നേതാക്കളും ചെന്നൈയിലെത്തി സ്റ്റാലിനെ നേരിൽ കാണുമെന്ന് രാഹുൽ ഗാന്ധി അറിയിച്ചു. മണ്ഡല പുനർനിർണയ ബില്ലിനെ ഒരുമിച്ച് പരാജയപ്പെടുത്തണമെന്ന് ആവശ്യപ്പെട്ടാണ് രാഹുൽ ഗാന്ധി കുറിപ്പ് പങ്കുവച്ചത്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.reporterlive.com/topnews/national/2026/11/29/rahul-gandhi-seeks-stalin-support-against-delimitation-bill"
+    },
+
+    {
+      "id": "904",
+      "type": "news",
+      "order": 8,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "Available Online Computer Tutor",
+        "en": "Create your own Websie"
+      },
+      "summary": {
+        "ml": "Experienced Tutor is available for Computer / IT Subjects.<br> Touch me 9745397722",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/onlinetutor.jpg",
+      "link": "https://github.com/bennykavil-hue/bennykavil"
+    },
+    {
+      "id": "42",
+      "type": "news",
+      "order": 11,
+      "category": {
+        "ml": "ലോകം",
+        "en": "world"
+      },
+      "title": {
+           "ml": "ഇസ്രയേലിൽ പ്രധാനമന്ത്രി പദം പങ്കിടാമെന്ന് നെതന്യാഹുവിൻ്റെ വാഗ്ദാനം; ചർച്ചയ്ക്ക് ക്ഷണിച്ച് ഐസൻകോട്ട്",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>ടെൽ അവീവ്: </b>ഇസ്രയേൽ സർക്കാർ രൂപീകരണത്തിൽ നിർണായക നീക്കവുമായി കാവൽ പ്രധാനമന്ത്രി ബെഞ്ചമിൻ നെതന്യാഹു. പ്രധാനമന്ത്രി പദം ടേം വ്യവസ്ഥയിൽ പങ്കിടാമെന്നാണ് നെതന്യാഹുവിൻ്റെ പുതിയ വാഗ്ദാനം. ആദ്യ ടേമിൽ ഗാദി ഐസൻകോട്ടിന് പ്രധാനമന്ത്രി സ്ഥാനം നൽകും. രണ്ടാമത്തെ ടേമിൽ നെതന്യാഹു പ്രധാനമന്ത്രിയാകും. നിർദ്ദേശത്തെ തുടർന്ന് നെതന്യാഹുവിനെ ഐസൻകോട്ട് ചർച്ചയ്ക്ക് ക്ഷണിച്ചിട്ടുണ്ട്.", 
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.reporterlive.com/topnews/international/2026/11/29/netanyahu-offers-eisenkot-rotating-prime-minister-role-israel"
+    },
+    {
+      "id": "43",
+      "type": "news",
+      "order": 56,
+      "category": {
+        "ml": "ലോകം",
+        "en": "world"
+      },
+      "title": {
+        "ml": "'ഇറാഖ് ട്രംപിൻ്റെ 'ഉപകരണം' ആകരുത്'; ബാഗ്ദാദിന് മുന്നറിയിപ്പുമായി ഇറാൻ പരമോന്നത നേതാവിൻ്റെ ഉപദേഷ്ടാവ്",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തെഹ്റാൻ: </b>അമേരിക്കൻ പ്രസിഡന്റ് ഡൊണാൾഡ് ട്രംപിന്റെ 'ഉപകരണം' ആയി ഇറാഖ് മാറരുതെന്ന മുന്നറിയിപ്പുമായി ഇറാൻ പരമോന്നത നേതാവിന്റെ ഉപദേഷ്ടാവ് മുഹമ്മദ് മുഖ്ബർ. ഇറാഖ് പ്രധാനമന്ത്രി അലി അൽ സൈദിയുടെ നടപടികളെ ട്രംപ് വെള്ളിയാഴ്ച പ്രശംസിച്ചതിന് പിന്നാലെയാണ് മുഖ്ബറിന്റെ മുന്നറിയിപ്പ്. ഇറാഖിൽ നിന്നുള്ള എണ്ണക്കടത്ത് തടയുക, അഴിമതി അവസാനിപ്പിക്കുക, രാജ്യത്തെ എല്ലാ ആയുധങ്ങളും സർക്കാരിന്റെ മാത്രം നിയന്ത്രണത്തിലാക്കുക തുടങ്ങിയ നടപടികളാണ് അലി അൽ സൈദി സ്വീകരിക്കുന്നതെന്നായിരുന്നു അമേരിക്കൻ പ്രസിഡൻ്റിൻ്റെ പ്രശംസ. കുർദിസ്ഥാൻ പ്രവിശ്യാ ഭരണകൂടത്തിന്റെ നിയന്ത്രണത്തിലായിരുന്ന സിറിയയുമായും ഇറാനുമായുമുള്ള അതിർത്തി പങ്കിടുന്ന കേന്ദ്രങ്ങൾ എണ്ണക്കടത്തുമായി ബന്ധപ്പെട്ട അന്വേഷണത്തെത്തുടർന്ന് ഇറാഖ് അതിർത്തി സേന ബുധനാഴ്ച അടച്ചിരുന്നു." , 
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.reporterlive.com/topnews/international/2026/11/28/iran-warns-iraq-against-becoming-tool-of-donald-trump"
+    },
+
+    {
+      "id": "8",
+      "type": "news",
+      "order": 12,
+      "category": {
+        "ml": "കാലാവസ്ഥ",
+        "en": "weather"
+      },
+      "title": {
+        "ml": "Current & Evening Outlook (Thursday, Nov 26)",
+        "en": ""
+      },
+      "summary": {
+        "ml":  "District rainfall forecast for keralam and lakshadweep",
+        "en": ""
+      },
+      "image": " images/news02.jpg",
+      "link": "https://sdma.kerala.gov.in/rainfall-2/"
+    },
+    {
+      "id": "91",
+      "type": "news",
+      "order": 14,
+      "category": {
+        "ml": "തൊഴിലവസരം",
+        "en": "employment"
+      },
+      "title": {
+        "ml": "കേരള പി. എസ്. സി.",
+        "en": ""
+      },
+      "summary": {
+        "ml": "കേരളത്തിലെ സര്‍ക്കാര്‍, അര്‍ദ്ധ സര്‍ക്കാര്‍, പൊതുമേഖലെ സ്ഥാപനങ്ങളിലേക്ക് വിവിധ തസ്തികകള്‍ക്കേ അപേക്ഷിക്കുവാന്‍ സന്ദര്‍ശിക്കുക. ",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/PSC.png",
+      "link": "https://www.keralapsc.gov.in/home-2"
+    },
+    {
+      "id": "51",
+      "type": "news",
+      "order": 15,
+      "category": {
+        "ml": "കായികം",
+        "en": "sports"
+      },
+      "title": {
+        "ml": "ക്രൈസ്റ്റ്ചർച്ചിൽ കിവീസ് ആധിപത്യം; 243 റൺസ് ലീഡ്",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>ക്രൈസ്റ്റ്ചർച്ച്:</b> ഇന്ത്യയ്ക്കെതിരായ രണ്ടാം ക്രിക്കറ്റ് ടെസ്റ്റിന്‍റെ മൂന്നാം ദിനം ന്യൂസിലന്‍ഡിന് മികച്ച ലീഡ്. മൂന്നാം ദിനം കളി നിര്‍ത്തുമ്പോള്‍ മൂന്നുവിക്കറ്റ് നഷ്ടത്തിൽ 133 റൺസെന്ന നിലയിലാണ്. 46 റണ്‍സുമായി രചിന്‍ രവീന്ദ്രയും അഞ്ചു റണ്‍സുമായി ഡാരില്‍ മിച്ചലുമാണ് ക്രീസില്‍..",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.deepika.com/sports/cricket/india-newzealand-test/newzealand-dominate-in-christchurch-243-run-lead-222572"
+    },
+    {
+      "id": "52",
+      "type": "news",
+      "order": 45,
+      "category": {
+        "ml": "കായികം",
+        "en": "sports"
+      },
+      "title": {
+        "ml": "സിറാജല്ല, ടീമിലെത്തിയത് പ്രസിദ്ധ് കൃഷ്ണ; പിന്തുണച്ച് അശ്വിന്‍",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>ആകാശ് </b>ദീപിന്റെ കണ്‍കഷന്‍ സബ്സ്റ്റിറ്റിയൂട്ടായി മുഹമ്മദ് സിറാജിന് പകരം പ്രസിദ്ധ് കൃഷ്ണയെ കൊണ്ടുവന്ന ടീം മാനേജ്മെന്റിന്റെ തീരുമാനത്തെ പിന്തുണച്ച് മുന്‍ ഇന്ത്യന്‍ സ്പിന്നര്‍ രവിചന്ദ്രന്‍ അശ്വിന്‍. ന്യൂസിലന്‍ഡിനെതിരായ രണ്ടാം ടെസ്റ്റില്‍ സിറാജിനെ ഒഴിവാക്കിയതില്‍ ക്രിക്കറ്റ് കമന്റേറ്റര്‍ ഹര്‍ഷ ഭോഗ്ലെ ചോദ്യങ്ങള്‍ ഉന്നയിച്ചിരുന്നു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.reporterlive.com/sports/cricket/2026/11/29/indian-cricket-mohammed-siraj-akash-deep"
+    },
+    {
+      "id": "71",
+      "type": "news",
+      "order": 17,
+      "category": {
+        "ml": "കുറ്റകൃത്യം",
+        "en": "crime"
+      },
+      "title": {
+        "ml": "വാടാനപ്പള്ളിയിൽ അയല്‍വീടിന്റെ വീടിന്റെ ടെറസിൽ യുവാവിന്റെ മൃതദേഹം; അന്വേഷണം",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തൃശൂർ∙ വാടാനപ്പള്ളിയിൽ യുവാവിനെ സമീപത്തെ വീടിന്റെ ടെറസിൽ <a href=https://www.manoramaonline.com/topics/crime/crime-news.html target=_blank rel=noopener noreferrer>മരിച്ച നിലയിൽ കണ്ടെത്തി</a>. എങ്ങണ്ടിയൂർ സ്വദേശി ജിതിനാണ് (26) മരിച്ചത്. ആത്മഹത്യയാണെന്നാണ് പ്രാഥമിക നിഗമനം. ദേഹത്ത് ചതവുകളോ മുറിവുകളോ ഇല്ല. ഫൊറൻസിക് സംഘം സ്ഥലത്തെത്തി. പോസ്റ്റുമോർട്ടം റിപ്പോർട്ട് ലഭിച്ചാലേ മരണകാരണം വ്യക്തമാകൂ.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/news/latest-news/2026/11/29/26-year-old-youth-found-dead-on-neighbours-terrace-in-vadanappally-thrissur.html"
+    },
+    {
+      "id": "73",
+      "type": "news",
+      "order": 54,
+      "category": {
+        "ml": "കുറ്റകൃത്യം",
+        "en": "crime"
+      },
+      "title": {
+        "ml": "വനിതാ ഗേറ്റ് കീപ്പർക്ക് നേരെ ആക്രമണം; കരിങ്കല്ല് എറിഞ്ഞു, അജ്ഞാതനായി തിരച്ചിൽ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "വടക്കാഞ്ചേരി ∙ പാർളിക്കാട് ലവൽക്രോസിൽ രാത്രി ഡ്യൂട്ടിയിൽ ഉണ്ടായിരുന്ന വനിതാ ഗേറ്റ്കീപ്പർ വിദ്യയ്ക്കു (40) നേരെ അജ്ഞാതന്റെ <a href=https://www.manoramaonline.com/topics/crime/attack.html target=_blank rel=noopener noreferrer>ആക്രമണം</a>. രാത്രി 11.45ന് അജ്ഞാതൻ വലിയ കരിങ്കല്ല് വിദ്യയുടെ തലയിലേക്ക് എറിയുകയായിരുന്നു. ഉടൻ വിദ്യ അപായ സൈറൺ മുഴക്കുകയും വടക്കാഞ്ചേരി റെയിൽവേ സ്റ്റേഷൻ മാസ്റ്ററെ വിവരം അറിയിക്കുകയും ചെയ്തു. <a href=https://www.manoramaonline.com/topics/judiciary/lawndorder/keralapolice.html target=_blank rel=noopener noreferrer>പൊലീസ്</a> സ്ഥലത്തെത്തിയെങ്കിലും അക്രമിയെ കണ്ടെത്താനായില്ല. തലയിൽ നിന്നു ചോരവാർന്ന് അവശ നിലയിലായ വിദ്യയെ ഉടൻ ആശുപത്രിയിൽ പ്രവേശിപ്പിച്ചു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/news/latest-news/2026/11/29/woman-railway-gatekeeper-attacked-with-heavy-stone-in-wadakkanchery-police-launch-manhunt.html"
+    },
+
+
+
+    {
+      "id": "9",
+      "type": "news",
+      "order": 19,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "അടിമാലിയിൽ കാണാതായ 2 വിദ്യാർഥികളുടെ മൃതദേഹം ജലാശയത്തിൽ ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>അടിമാലി </b>∙ പണിക്കൻകുടി സ്കൂളിലെ രണ്ടു <a href=https://www.manoramaonline.com/topics/educationncareer/students.html target=_blank rel=noopener noreferrer>വിദ്യാർഥികളുടെ</a><a href=https://www.manoramaonline.com/topics/educationncareer/students.html target=_blank rel=noopener noreferrer>വിദ്യാർഥികളുടെ</a> മൃതദേഹം ജലാശയത്തിൽ കണ്ടെത്തി. പണിക്കൻകുടി ചിറയിൽ സന്തോഷിന്റെ മകൻ ക്രിസ്റ്റോ (14), തിങ്കൾക്കാട് പാറയ്ക്കൽ ബ്രിജേഷിന്റെ മകൻ അരുൺ (14) എന്നിവരുടെ <a href=https://www.manoramaonline.com/topics/health/death.html target=_blank rel=noopener noreferrer>മൃതദേഹമാണ്</a> കണ്ടെത്തിയത്." ,
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/news/latest-news/2026/11/29/adimali-tragedy-bodies-of-two-missing-school-students-recovered-from-water-body.html"
+    },
+    
+    {
+      "id": "9",
+      "type": "news",
+      "order": 55,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "'നമ്മളാരേലും കരുതുന്നോ പ്രസിഡന്റിനെ നേരിൽ കാണാൻ പറ്റൂന്ന്... അതും വീടിന്റെ മുന്നിൽ'; ചട്ടുകപ്പാറ റോഡിലൂടെ രാഷ്ട്രപതി: കൺനിറയെക്കണ്ട് നാട്ടുകാർ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>കണ്ണൂർ </b>∙‘നമ്മളാരേലും കരുതുന്നോ പ്രസിഡന്റിനെ നേരിൽ കാണാൻ പറ്റൂന്ന്... അതും വീടിന്റെ മുന്നിൽ. ഒരിക്കലും മറക്കാനാവാത്ത അനുഭവമായിരുന്നു..’ വാക്കുകൾ വടുവൻകുളം സ്വദേശി കെ.പി.സുജിനയുടേതാണ്. കഴിഞ്ഞ ദിവസം സുജിന താമസിക്കുന്ന ചട്ടുകപ്പാറ റോഡിലൂടെ രാഷ്ട്രപതിയെയും വഹിച്ചുള്ള വാഹനവ്യൂഹം കടന്നുപോയി. വാഹനത്തിന്റെ പിൻസീറ്റിലിരുന്നു രാഷ്ട്രപതി ദ്രൗപദി ‍മുർമു പുഞ്ചിരിയോടെ കൈകാണിച്ചു. ഇന്ത്യൻ രാഷ്ട്രപതിയെ നേരിൽകണ്ടതിന്റെ ആഹ്ലാദം സുജിന ഉൾപ്പെടെയുള്ള നാട്ടുകാരുടെ വാക്കുകളിൽ തെളിയുന്നു." ,
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/district-news/kannur/2026/11/29/president-droupadi-murmu-kannur-visit.html"
+    },
+
+    {
+      "id": "21",
+      "type": "news",
+      "order": 23,
+      "category": {
+        "ml": "പ്രാദേശികം",
+        "en": "local"
+      },
+      "title": {            
+        "ml":"ആ ഒരാൾ വന്നു കുതിരയെ നോക്കുവാൻ; റിമാൻഡിൽ കഴിയുന്ന യുവാവിന്റെ കുതിരകളെ കൈമാറി",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>കോഴിക്കോട് ∙</b> കുടുംബനാഥയെ വെടിവെച്ചു പരുക്കേൽപിച്ച കേസിൽ റിമാൻഡിലായ കുതിര വളർത്തുകാരനായ യുവാവിന്റെ രണ്ടു കുതിരകളെ പരിപാലിക്കാൻ കലക്ടറുടെ ഉത്തരവിൽ കുന്നമംഗലം സ്വദേശിക്ക് കൈമാറി. വെള്ളയിൽ ബിജി റോഡിൽ ചെട്ടിത്തോപ്പ് പറമ്പ് ഷിംജിത്തിന്റെ കുതിരകളെ ആണ് കുന്നമംഗലം വരിട്ട്യാക്കിൽ സ്വദേശിയും കുതിര വളർത്തുകാരനുമായ വരിയട്ടേക്കൽ പറമ്പ് അതുൽദാസിന് കൈമാറിയത്. കുതിരച്ചാണകം അയൽ വീട്ടിലേക്ക് ഒഴുക്കിയതുമായി ബന്ധപ്പെട്ട തർക്കത്തിലാണ് യുവാവ് കുടുംബനാഥയെ പരുക്കേൽപിച്ചത്.&nbsp;",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/district-news/kozhikode/2026/11/29/kozhikode-horse-custody-collector-order.html"
+    },
+    {
+       "id": "22",
+      "type": "news",
+      "order": 36,
+      "category": {
+        "ml": "പ്രാദേശികം",
+        "en": "local"
+      },
+      "title": {            
+        "ml": "മണ്ണ് കിട്ടാനില്ലെന്നു വാദം: കൊരട്ടി മേൽപ്പാലം വൈകും; ഡിസംബറിൽ തീരേണ്ട പണിയിൽ ഒരു സ്പാൻ പോലും പൂർത്തിയായില്ല" ,
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>കൊരട്ടി </b>∙ ദേശീയപാതയിൽ ജംക്‌ഷനിലെ മേൽപ്പാലം നിർമാണം നിശ്ചയിച്ച സമയത്ത് തീരില്ലെന്ന് ഉറപ്പായി. നിർമാണകാലാവധി നീട്ടി നൽകിയെങ്കിലും പൂർ‌ത്തിയാവില്ലെന്നാണ് സൂചന. മണ്ണു കിട്ടാനില്ലെന്നതാണു കരാർ കമ്പനിയായ പിഎസ്ടി പറയുന്ന പുതിയ വാദം.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/news/latest-news/2026/11/25/thrissur-medical-college-missing-patient-death.html"
+    },
+    {
+       "id": "23",
+      "type": "news",
+      "order": 59,
+      "category": {
+        "ml": "പ്രാദേശികം",
+        "en": "local"
+      },
+      "title": {            
+        "ml": "രാഷ്ട്രപതിയുടെ സന്ദർശനം: ഗുരുവായൂരില്‍ ഉച്ചയ്ക്ക് 1.30 മുതൽ 4.45 വരെ ഭക്തർക്ക് പ്രവേശനമില്ല; ഗതാഗതനിയന്ത്രണം" ,
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തൃശൂർ </b>∙ രാഷ്ട്രപതി ദ്രൗപദി മുർമുവിന്റെ സന്ദർശനത്തിന്റെ ഭാഗമായി ഇന്നു തൃശൂർ നഗരത്തിലും ഗുരുവായൂരിലും ദേശീയപാത 544ലും കർശന ഗതാഗതനിയന്ത്രണങ്ങൾ. രാവിലെ 9 മുതൽ മണ്ണുത്തി, കിഴക്കേക്കോട്ട, പെൻഷൻമൂല, ചെമ്പൂക്കാവ്, പാട്ടുരായ്ക്കൽ, പൂങ്കുന്നം റൂട്ടിലും സ്വരാജ് റൗണ്ടിലും സമീപ റോഡുകളിലും പാർക്കിങ് കർശനമായി നിരോധിക്കും. വാഹനവ്യൂഹം കടന്നുപോകുന്ന പ്രധാനപാതയിലും ഉപപാതകളിലും ഗതാഗതം നിരോധിക്കും.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/district-news/thrissur/2026/11/27/president-droupadi-murmu-thrissur-guruvayur-visit.html"
+    },
+   {
+      "id": "81",
+      "type": "news",
+      "order": 26,
+      "category": {
+        "ml": "ടെക്നോളജി",
+        "en": "technology"
+      },
+      "title": {
+        "ml": "'എഐ മനുഷ്യനെ അവരവർ കേൾക്കാൻ ആഗ്രഹിക്കുന്ന കാര്യങ്ങളിലേക്ക് മാത്രം ചുരുക്കുന്നു'; ഡിജിറ്റൽ ലോകം ഒരു 'എക്കോ ചേംബർ' ആയി മാറിയെന്ന് ശശി തരൂർ"
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം:</b> നിർമ്മിത ബുദ്ധിയും ഡിജിറ്റൽ അൽഗോരിതങ്ങളും മനുഷ്യനെ അവരവർ കേൾക്കാൻ ആഗ്രഹിക്കുന്ന കാര്യങ്ങളിലേക്ക് മാത്രം ചുരുക്കുകയാണെന്ന് ഡോ. ശശി തരൂർ എംപി. കനകക്കുന്നിൽ ഏഷ്യാനെറ്റ് ന്യൂസ് സംഘടിപ്പിച്ച 'അഗോറ 2026' വേദിയിൽ സംസാരിക്കുകയായിരുന്നു അദ്ദേഹം. എല്ലാവരുടെയും ശബ്‍ദം കേൾക്കേണ്ട വേദിയാകേണ്ടിയിരുന്ന ഡിജിറ്റൽ ലോകം ഇന്ന് അൽഗോരിതങ്ങൾ കാരണം ഒരു 'എക്കോ ചേംബർ' ആയി മാറിയിരിക്കുകയാണ്. വിയോജിക്കുന്നവരെ കേൾക്കുന്നതിന് പകരം അവരെ ബ്ലോക്ക് ചെയ്യുന്ന പ്രവണതയാണ് ഇന്നുള്ളതെന്നും, എന്നാൽ വ്യത്യസ്തമായ അഭിപ്രായങ്ങൾ കേൾക്കാനും അറിവ് നേടാനുമുള്ള ഇടമാണ് യഥാർത്ഥ 'അഗോറ' എന്നും അദ്ദേഹം പറഞ്ഞു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.asianetnews.com/web-exclusive/ai-reduces-humans-to-only-what-they-want-to-hear-says-shashi-tharoor-articleshow-6x6h3z4"
+    },  
+    {
+      "id": "81",
+      "type": "news",
+      "order": 46,
+      "category": {
+        "ml": "ടെക്നോളജി",
+        "en": "technology"
+      },
+      "title": {
+        "ml": "ഇന്ത്യയില്‍ നിന്ന് റിക്വസ്റ്റ് പ്രളയം! 3 മാസത്തിനിടെ യൂട്യൂബ് നീക്കിയത് 34.4 ലക്ഷം; ഞെട്ടിച്ച് കണക്ക്"
+      },
+      "summary": {
+        "ml": "യൂട്യൂബില്‍ നിന്ന് വിഡിയോ പിന്‍വലിക്കണമെന്ന് ആവശ്യപ്പെട്ടുള്ള റിക്വസ്റ്റുകള്‍ ഏറ്റവുമധികം ഇന്ത്യയില്‍ നിന്നാണ് ലഭിച്ചതെന്ന് കമ്പനിയുടെ കണക്ക്. ഈ വര്‍ഷം ഏപ്രില്‍ മുതല്‍ ജൂണ്‍വരെയുള്ള കാലയളവില്‍ മാത്രം 34.4 ലക്ഷം വിഡിയോകള്‍ നീക്കം ചെയ്തുവെന്ന് യൂട്യൂബിന്‍റെ ഏറ്റവും പുതിയ കമ്യൂണിറ്റി ഗൈഡ്​‌ലൈന്‍ എന്‍ഫോഴ്സ്മെന്‍റ് റിപ്പോര്‍ട്ടില്‍ പറയുന്നു. ജനുവരി മുതല്‍ മാര്‍ച്ച് വരെയുള്ള കാലയളവുമായി താരതമ്യപ്പെടുത്തിയാല്‍ ഇത് 28 ശതമാനം കൂടുതലാണെന്നും റിപ്പോര്‍ട്ട് പറയുന്നു.&nbsp;",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramanews.com/technology/latest/2026/11/26/india-leads-global-youtube-video-takedown-requests-with-three-lakh-44-million.html"
+    },  
+    {
+      "id": "81",
+      "type": "news",
+      "order": 58,
+      "category": {
+        "ml": "ടെക്നോളജി",
+        "en": "technology"
+      },
+      "title": {
+        "ml": "എട്ടുവർഷത്തെ യാത്രയ്ക്ക് വിരാമം; ബുധന്റെ ഭ്രമണപഥത്തിൽ ബെപികൊളംബോ; ഇനി രഹസ്യങ്ങൾ തേടും"
+      },
+      "summary": {
+        "ml": "ഭൂമിയിൽ നിന്ന് പുറപ്പെട്ടിട്ട് എട്ട് വർഷം... കോടിക്കണക്കിന് കിലോമീറ്ററുകൾ നീണ്ട യാത്ര... സൂര്യനോട് ഏറ്റവും അടുത്തുള്ള ഗ്രഹത്തെ ലക്ഷ്യമാക്കി നടത്തിയ അതിസങ്കീർണമായ ബഹിരാകാശ ദൗത്യം ഒടുവിൽ ചരിത്രം കുറിച്ചിരിക്കുകയാണ്. യൂറോപ്യൻ ബഹിരാകാശ ഏജൻസിയും ജപ്പാനും സംയുക്തമായി വികസിപ്പിച്ച ബെപികൊളംബോ പേടകം ബുധന്റെ ഭ്രമണപഥത്തിലെത്തി. 2018ൽ ആരംഭിച്ച യാത്രയാണ് നിർണായക നാഴികക്കല്ല് പിന്നിട്ടത്. ബുധന്റെ രഹസ്യങ്ങൾ കണ്ടെത്താൻ രണ്ട് പേടകങ്ങളുമായി എത്തിയ ബെപികൊളംബോയുടെ നേട്ടം ബഹിരാകാശ ഗവേഷണത്തിൽ പുതിയ അധ്യായം തുറക്കുകയാണ്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramanews.com/technology/science/2026/11/22/bepicolombo-reaches-mercury-orbit.html"
+    },  
+   
+    {
+      "id": "101",
+      "type": "news",
+      "order": 23,
+      "category": {
+        "ml": "പൊതുവിജ്ഞാനം",
+        "en": "GK"
+      },
+      "title": {
+        "ml":"Tips for Mobile Users",
+        "en": ""
+      },
+      "summary": 
+      {
+        "ml":"<section><h3>Security &amp; Privacy</h3><ul><li><strong>Set a strong lock screen.</strong> Use a complex PIN, password, or biometric lock (fingerprint or face unlock) so strangers cannot access your apps.</li><li><strong>Enable device tracking.</strong> Turn on &quot;Find My Device&quot; (Android) or &quot;Find My&quot; (iPhone) so you can locate, lock, or erase your phone remotely if it goes missing.</li><li><strong>Be careful with links and downloads.</strong> Only install apps from official stores like Google Play or the Apple App Store, and avoid tapping links in unexpected texts or emails.</li><li><strong>Pin apps before lending your phone.</strong> Use Screen Pinning (Android) or Guided Access (iPhone) to lock a single app on your screen before handing your device to someone else.</li><li><strong>Add emergency details.</strong> Save an &quot;In Case of Emergency&quot; (ICE) contact and basic medical info on your lock screen so first responders can reach family without unlocking your phone.</li></ul></section><section><h3>Battery &amp; Performance</h3><ul><li><strong>Keep 10–20% of your storage free.</strong> Deleting unused apps and duplicate photos prevents your phone from slowing down.</li><li><strong>Restart your phone once a week.</strong> A quick reboot clears temporary memory glitches and keeps apps running smoothly.</li><li><strong>Install system updates promptly.</strong> Updates patch security holes and often improve battery efficiency.</li><li><strong>Tame power-hungry settings.</strong> Turn on Adaptive Battery, use dark mode, lower your screen brightness, and check your battery settings to spot apps draining power in the background.</li></ul></section><section><h3>Everyday Shortcuts &amp; Tricks</h3><ul><li><strong>Move the text cursor accurately.</strong> Press and hold the spacebar on your keyboard, then slide your finger left or right to place the cursor exactly where you want to edit.</li><li><strong>Share Wi-Fi with a QR code.</strong> Open your connected Wi-Fi network settings and tap the share/QR icon so guests can scan and connect without typing passwords.</li><li><strong>Scan documents with your camera.</strong> Use the built-in scanner in the Notes app (iPhone) or Google Drive (Android) to turn paper receipts and forms into clean PDFs.</li><li><strong>Wipe your camera lens.</strong> Give the rear lens a quick wipe with a soft cloth before taking photos to remove pocket smudges and prevent blurry, hazy shots.</li></ul></section><section><h3>Digital Wellbeing</h3><ul><li><strong>Bundle or silence non-urgent notifications.</strong> Turn off alerts for shopping, games, and social media so only messages from real people interrupt you.</li><li><strong>Schedule Bedtime or Focus modes.</strong> Automatically silence notifications and dim your screen an hour before sleep to help you wind down.</li></ul></section>"
+      },
+      "image": "",
+      "link": "https://www.google.com/search?q=tips+for+mbile+phone+users&oq=tips+for+mbile+phone+users&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQABgWGB4yDQgCEAAYhgMYgAQYigUyDQgDEAAYhgMYgAQYigUyDQgEEAAYhgMYgAQYigUyBwgFEAAY7wUyBwgGEAAY7wUyBwgHEAAY7wUyBwgIEAAY7wXSAQkxMDAyMGowajSoAgCwAgE&sourceid=chrome&source=chrome.ob&ie=UTF-8"
+    },
+    {
+      "id": "92",
+      "type": "news",
+      "order": 25,
+      "category": {
+        "ml": "തൊഴിലവസരം",
+        "en": "employment"
+      },
+      "title": {
+        "ml": "",
+        "en": ""
+      },
+      "summary": {
+        "ml": "",
+        "en": ""
+      },
+      "image": "",
+      "link": "/"
+    },
+    
+    {
+      "id": "019",
+      "type": "news",
+      "order": 61,
+      "category": {
+        "ml": "ബിസിനസ്",
+        "en": "business"
+      },
+      "title": {
+        "ml": "ഇന്നത്തെ ഓഹരി വിപണി",
+        "en": "Business news"
+      },
+      "summary": {
+        "ml": "<a href='https://www.bseindia.com/'>ബി.എസ്. ഇ സെന്‍സെക്സ് :83,339.26 <span style='color:red;'>-984.34( ▼ 1.17%) </span> ഇന്ന് </a><br><a href='https://www.nseindia.com/market-data/live-market-indices'> എൻ.എസ്.ഇ നിഫ്റ്റി : 25,607.20 <span style='color:red;'> -277.30 ( ▼ -1.07%)</a> ",
+        "en": "Short news summary."
+      },
+      "image": "images/sharemarket.png",
+      "link": ""
+    },
+    {
+      "id": "020",
+      "type": "news",
+      "order": 62,
+      "category": {
+        "ml": "'സ്വർണ്ണം, വെള്ളി നിരക്കുകള്‍",
+        "en": "business"
+      },
+      "title": {
+        "ml": "'‍സ്വർണ്ണം, വെള്ളി നിരക്കുകള്‍",
+        "en": "Business news"
+      },
+      "summary": {
+        "ml": "<b> സ്വര്‍ണ്ണം  22K ഗ്രാമിന്  <span style='color:green;'> ₹ 11,770  ₹ +330 ▲  )   </span>) <br> വെള്ളി ഗ്രാമിന്  (<span style='color:green;'>₹ 170 ( ₹ 5 ▲ ) </span> ) </b>",
+        "en": "Short news summary."
+      },
+      "image": "images/goldsilver.jfif",
+      "link": "https://bullions.co.in/location/thiruvananthapuram/"
+    },
+    {
+      "id": "900",
+      "type": "news",
+      "order": 19,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "ഇ-സേവനങ്ങള്‍ ഇനി വിരല്‍ തുമ്പില്‍ ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "വരി നില്‍ക്കേണ്ട, യാത്ര ചെയ്യേണ്ട, സമയ പരിധിയില്ല, കലാവസ്ഥ ഭീഷണിയൊന്നുമില്ലാതെ, ഏതൊരു ഇ-സേവനങ്ങളും നിങ്ങളുടെ വിരല്‍തുമ്പല്‍ലഭ്യമാക്കു്ന്നു. ബന്ധപ്പെടുക. <a href='tel:919745397722'><b> 9745397722 </b></a>",
+        "en": ""
+      },
+      "image": "https://geocities.ws/e-paper/images/e-services.jpg",
+      "link": "https://onlineserviceshub.in/e-district/"
+    },
+    {
+      "id": "901",
+      "type": "news",
+      "order": 9,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "വെബ് ഡിസൈനര്‍ & ട്രെയിനര്‍.",
+        "en": "Freelance Web Designer & Coach"
+      },
+      "summary": {
+        "ml": "വെബ് ഡിസൈനര്‍ & ട്രെയിനര്‍. ബന്ധപ്പെടുക <a href='tel:919745397722'>9745397722</a>",
+        "en": ""
+      },
+      "image": "https://geocities.ws/e-paper/images/freelance.png",
+      "link": "https://geocities.ws/bennykavil/"
+    },
+    {
+      "id": "903",
+      "type": "news",
+      "order": 29,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "സായഹ്ന വാർത്തകള്‍",
+        "en": "Freelance Web Designer & Coach"
+      },
+      "summary": {
+        "ml": "നിങ്ങളുടെ മൊബൈലില്‍ ലഭിക്കുവാന്‍ ഈ ലിങ്ക് ഉപയോഗിക്കുക.",
+        "en": ""
+      },
+      "image": "https://geocities.ws/e-paper/images/logo.png",
+      "link": "https://chat.whatsapp.com/BGfdihgMvERAhCezlxYanF?s=cl&p=a&ilr=1"
+    },
+    {
+      "id": "904",
+      "type": "news",
+      "order": 29,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "Are you trapped in Computer / IT issues?",
+        "en": ""
+      },
+      "summary": {
+        "ml": "",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/Computer_IT_Trouble_350x50.gif",
+      "link": "https://wa.me/919745397722?text= encodeURIComponent('May I Help you? Describe your issue, ')"
+    },
+    {
+      "id": "904",
+      "type": "news",
+      "order": 30,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "Online services in your Finger Tips",
+        "en": ""
+      },
+      "summary": {
+        "ml": "No queue / No Travel",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/noqueue.gif",
+      "link": "https://onlineserviceshub.in/"
+    },
+    {
+      "id": "905",
+      "type": "news",
+      "order": 30,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "കുറഞ്ഞ ചിലവില്‍ സായാഹ്ന പത്രത്തില്‍ പരസ്യം ചെയ്യു.",
+        "en": ""
+      },
+      "summary": {
+        "ml": "കുറഞ്ഞ ചിലവില്‍ സായാഹ്ന പത്രത്തിലൂടെ നിങ്ങളുടെ സേവനങ്ങള്‍, ബിസിനസ്, ആഘോഷങ്ങള്‍, അറിയിപ്പുകള്‍,.......പരസ്യം ചെയ്യുവാനുള്ള സാഹചര്യം.",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/advt1.jpg",
+      "link": "https://wa.me/919745397722?text= encodeURIComponent('We will Help you. Semd your requiest here., ')"
+    },
+    {
+      "id": "908",
+      "type": "news",
+      "order": 30,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "ഉപകാര സ്മരണ.",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<span style='color:red; fornt-weight:bold;'>വിശുദ്ധ യൂദാസ്ലീഹായുടെ നൊവേന.</span><br> മിശിഹായുടെ സ്നേഹിതനും വിശ്വസ്തദാസനുമായ വി. യൂദാശ്ലീഹായേ, ഏറ്റവും കഷ്ടപ്പെടുന്ന എനിക്കുവേണ്ടി അപേക്ഷിക്കണമേ. യാതൊരു സഹായവും ഫലസിദ്ധിയുമില്ലാതെ വരുന്ന സന്ദര്‍ഭത്തില്‍ ഏറ്റവും ത്വരിതവും, ഗോചരവുമായ സഹായം ചെയ്യുന്നതിന് അങ്ങേക്ക് വിശേഷവിധിയായാി കിട്ടിയിരിക്കുന്ന അനുഗ്രഹത്തെ അങ്ങ് ഉപയോഗിക്കണമെ. എന്‍റെ എല്ലാ ആവശ്യങ്ങളിലും വിശിഷ്യ(ആവശ്യം പറയുക) അങ്ങേ സഹായം ഞാനപേക്ഷിക്കുന്നു. ഭാഗ്യപ്പെട്ട യൂദാസ്ലീഹായേ, അങ്ങേ ഈ അനുഗ്രഹത്തെ ഞാന്‍ സദാ ഓര്‍ക്കുമെന്നും അങ്ങേ സ്തുതികളെ ലോകത്തെങ്ങും അറിയിക്കുമെന്നും ഞാന്‍ വാഗ്ദാനം ചെയ്യുന്നു. <b>ആമ്മേന്‍</b>",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/stjude.jpg",
+      "link": ""
+    },
+
+    {
+      "id": "999",
+      "type": "news",
+      "order": 32,
+      "category": {
+        "ml": "നിര്യാതനായി",
+        "en": "obit"
+      },
+      "title": {
+        "ml": "",
+        "en": ""
+      },
+      "summary": {
+        "ml": "",
+        "en": ""
+      },
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "950",
+      "type": "news",
+      "order": 32,
+      "category": {
+        "ml": "ന്യൂസ്",
+        "en": "paper"
+      },
+      "title": {
+        "ml": "<b>📰</b> പ്രമുഖ പത്രങ്ങളിലൂടെ..................",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<ul><li><a href='https://keralakaumudi.com/' target='_blank'>കേരള കൌമുദി</a> </li><li> <a href='https://www.mathrubhumi.com/' target='_blank'>മാതൃഭൂമി</a> </li><li> <a href='https://www.deepika.com/' target='_blank'>ദീപിക</a></li><li><a href='https://www.manoramaonline.com/' target='_blank'>മലയാള മനോരമ</a></li></ul><br>🌐 Web Sites.<br><ul><li><a href='https://www.reporterlive.com/' target='_blank'> റിപ്പോര്‍ട്ടര്‍ ടി.വി.</a> </li><li><a href='https://www.asianetnews.com/' target='_blank'> ഏഷ്യനെറ്റ് ന്യൂസ് </a> </li><li><a href='https://www.twentyfournews.com/' target='_blank'> ട്വിന്‍റി ഫോര്‍ ന്യൂസ് </a> </li></li><li><a href='https://www.mangalam.com/' target='_blank'> മംഗളം</a> </li>  </ul>",
+        "en": ""
+      },
+      "image": "",
+      "link": ""
+    },
+
+    {
+      "id": "907",
+      "type": "news",
+      "order": 31,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "സുര്യനു കീഴില്‍ ഏതൊരു ഓണ്‍ലൈന്‍ സേവനങ്ങള്‍ക്കും.",
+        "en": "Create your own Websie"
+      },
+      "summary": {
+        "ml": "ഞങ്ങളെ ബന്ധപ്പെടുക. Experienced Professionals since 1986.",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/anyservices.jpeg",
+      "link": "https://onlineserviceshub.in/"
+    },
+    {
+      "id": "907",
+      "type": "news",
+      "order": 31,
+      "category": {
+        "ml": "ആശംസകള്‍",
+        "en": "gret"
+      },
+      "title": {
+        "ml": "",
+        "en": ""
+      },
+      "summary": {
+        "ml": "",
+        "en": ""
+      },
+      "image": "",
+      "link": ""
+    },
+
+    {
+      "id": "905",
+      "type": "news",
+      "order": 31,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "സ്വന്തം വെബ് സൈറ്റ് നിർമ്മിക്കുക.",
+        "en": "Create your own Websie"
+      },
+      "summary": {
+        "ml": "99.00 രൂപക്ക് സ്വന്തം വെബ് സൈറ്റ് ഉണ്ടാക്കുക. ",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/learnhtml.jpg",
+      "link": "https://onlineserviceshub.in/"
+    }
+  ]
+}

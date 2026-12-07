@@ -279,26 +279,26 @@
       "image": " images/lead.jpg",
       "link": "https://www.asianetnews.com/web-exclusive-magazine/western-ghats-elephant-collaring-telemetry-chakkakomban-arikomban-human-wildlife-conflict-articleshow-1ryv4v7"
     },
+
     {
       "id": "001",
       "type": "news",
       "order": 1,
       "category": {
-        "ml": "കാർട്ടൂൺ",
-        "en": ""
+        "ml": "പ്രത്യേക ദിനങ്ങൾ",
+        "en": "Special Days"
       },
       "title": {
         "ml": "Special Days Today – 7 December 2026 (Monday)",
-        "en": ""
+        "en": "Special Days Today – 7 December 2026"
       },
       "summary": {
-       "ML":"<section><h2>1. Armed Forces Flag Day 🇮🇳</h2><ul><li>First observed in 1949.</li><li>Honours the courage, dedication and sacrifices of the Indian Army, Navy and Air Force.</li><li>Recognises the contributions of veterans, war widows and families of fallen soldiers.</li><li>Encourages voluntary donations for the welfare and rehabilitation of ex-servicemen.</li></ul></section><section><h2>2. International Civil Aviation Day ✈️</h2><ul><li>Commemorates the signing of the Chicago Convention on 7 December 1944.</li><li>Highlights the importance of international aviation.</li><li>Promotes safe, secure and sustainable air transport.</li><li>Recognises aviation's contribution to global connectivity and economic development.</li></ul></section>",
-       "en": ""
+        "ml": "<section><h2>1. Armed Forces Flag Day 🇮🇳</h2><ul><li>First observed in 1949.</li><li>Honours the courage, dedication and sacrifices of the Indian Army, Navy and Air Force.</li><li>Recognises the contributions of veterans, war widows and families of fallen soldiers.</li><li>Encourages voluntary donations for the welfare and rehabilitation of ex-servicemen.</li></ul></section><section><h2>2. International Civil Aviation Day ✈️</h2><ul><li>Commemorates the signing of the Chicago Convention on 7 December 1944.</li><li>Highlights the importance of international aviation.</li><li>Promotes safe, secure and sustainable air transport.</li><li>Recognises aviation's contribution to global connectivity and economic development.</li></ul></section>"
       },
-      "image": " images/news01.jpg",
+      "image": "images/news01.jpg",
       "link": "https://en.wikipedia.org/wiki/Armed_Forces_Flag_Day"
     },
-        {
+    {
       "id": "906",
       "type": "news",
       "order": 3,

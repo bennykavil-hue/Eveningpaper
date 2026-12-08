@@ -10,7 +10,13 @@
     "showLegacyNotice": true
   },
   "issues": [
-    
+      {
+      "issue": 533,
+      "date": "2026-12-08",
+      "status": "To be published",
+      "path": "https://bennykavil-hue.github.io/Eveningpaper/08122026/"
+    },
+  
     {
       "issue": 532,
       "date": "2026-12-07",

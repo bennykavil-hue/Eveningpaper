@@ -1,0 +1,1137 @@
+{
+  "settings": {
+    "publicationDate": "2027-01-02",
+    "defaultLanguage": "ml",
+    "malayalamDate": {
+      "ml": "ധനു 18 1202",
+      "en": "Thulam 118, 1202"
+    },
+    "hijriDate": {
+      "ml": "22 ജമാദുൽ ആഖിര്‍-റജബ് 1448",
+      "en": ""
+    },
+    "volume": 4,
+    "issue": 554,
+    "edition": {
+      "ml": "നാടിന്‍റെ സ്പന്ദനം.. ",
+      "en": "Evening Edition"
+    },
+    "specialDay": {
+      "ml": "",
+      "en": ""
+    },
+    "footerNotice": {
+      "ml": "അബോക്കസ് ഇന്റലിമാക് പ്രസിദ്ധീകരണം. നിങ്ങളുടെ അഭിപ്രായങ്ങൾ 9745397722 എന്ന നമ്പരിലേക്ക് വാട്ട്സ് ആപ്പ് ചെയ്യുക.",
+      "en": "For feedback and suggestions, WhatsApp 9745397722."
+    },
+    "copyright": {
+      "ml": "എല്ലാ അവകാശങ്ങളും സംരക്ഷിതം",
+      "en": "All Rights Reserved"
+    },
+    "navigationSections": [
+      {
+        "id": "kerala",
+        "category": "കേരളം"
+      },
+      {
+        "id": "news",
+        "category": "ന്യൂസ്"
+      },
+
+      {
+        "id": "weather",
+        "category": "കാലാവസ്ഥ"
+      },
+
+      {
+        "id": "local",
+        "category": "പ്രാദേശികം"
+      },
+      {
+        "id": "india",
+        "category": "ഇന്ത്യ"
+      },
+      {
+        "id": "world",
+        "category": "ലോകം"
+      },
+      {
+        "id": "employment",
+        "category": "തൊഴിലവസരം"
+      },
+      {
+        "id": "cartoon",
+        "category": "കാര്‍ട്ടൂണ്‍ കോര്‍ണര്‍"
+      },
+      {
+        "id": "GK",
+        "category": "പൊതുവിജ്ഞാനം"
+      },
+      {
+        "id": "sports",
+        "category": "കായികം"
+      },
+      {
+        "id": "crime",
+        "category": "കുറ്റകൃത്യം"
+      },
+      {
+        "id": "technology",
+        "category": "ടെക്നോളജി"
+      },
+      {
+        "id": "business",
+        "category": "ബിസിനസ്"
+      },
+      {
+        "id": "gret",
+        "category": "ആശംസകള്‍"
+      },
+
+      {
+        "id": "obit",
+        "category": "നിര്യാതനായി"
+      }
+    ]
+  },
+  "labels": {
+    "ml": {
+      "breaking": "BREAKING"
+    },
+    "en": {
+      "breaking": "BREAKING"
+    }
+  },
+  "branding": {
+    "name": {
+      "ml": "സായാഹ്ന വാർത്ത.",
+      "en": "Evening News"
+    },
+    "tagline": {
+      "ml": "നമ്മുടെ നാടിന്റെ ഇന്നത്തെ പ്രധാന വാർത്തകൾ",
+      "en": "Today's important news"
+    },
+    "motto": {
+      "ml": "Great change begins with good thoughts, noble actions and the courage to make a difference.",
+      "en": ""
+    }
+  },
+  "navigation": [
+    {
+      "label": {
+        "ml": "കഴിഞ്ഞപതിപ്പുകള്‍",
+        "en": "last Editions"
+      },
+      "link": "https://bennykavil-hue.github.io/Eveningpaper/"
+    },
+    {
+      "label": {
+        "ml": "ഇന്നത്തെ ടിപ്പ്",
+        "en": "Knoweldgetip"
+      },
+      "link": "#knowledgeTipSection"
+    },
+    {
+        "label": {
+        "ml": "വാര്‍ത്ത ഉറവിടം",
+        "en": "news"
+      },
+      "link": "#news"
+    },
+    
+     {
+        "label": {
+        "ml": "കാലാവസ്ഥ",
+        "en": "weather"
+      },
+      "link": "#weather"
+    },
+ 
+    {
+      "label": {
+        "ml": "കേരളം",
+        "en": "Kerala"
+      },
+      "link": "#kerala"
+    },
+    {
+      "label": {
+        "ml": "പ്രാദേശികം",
+        "en": "Local"
+      },
+      "link": "#local"
+    },
+    {
+      "label": {
+        "ml": "ഇന്ത്യ",
+        "en": "India"
+      },
+      "link": "#india"
+    },
+    {
+      "label": {
+        "ml": "കാർട്ടൂൺ",
+        "en": "cartoon"
+      },
+      "link": "#cartoon"
+    },
+    {
+      "label": {
+        "ml": "തൊഴിലവസരം",
+        "en": "employment"
+      },
+      "link": "#employment"
+    },
+    {
+      "label": {
+        "ml": "ലോകം",
+        "en": "World"
+      },
+      "link": "#world"
+    },
+    {
+      "label": {
+        "ml": "കുറ്റകൃത്യം",
+        "en": "crime"
+      },
+      "link": "#crime"
+    },
+    {
+      "label": {
+        "ml": "ടെക്നോളജി",
+        "en": "technology"
+      },
+      "link": "#technology"
+    },
+    {
+      "label": {
+        "ml": "കായികം",
+        "en": "sports"
+      },
+      "link": "#sports"
+    },
+    {
+      "label": {
+        "ml": "പൊതുവിജ്ഞാനം",
+        "en": "GK"
+      },
+      "link": "#GK"
+    },
+    {
+      "label": {
+        "ml": "ബിസിനസ്",
+        "en": "Business"
+      },
+      "link": "#business"
+    },
+    {
+      "label": {
+        "ml": "ആശംസകള്‍",
+        "en": "Greetings"
+      },
+      "link": "#gret"
+    },
+    {
+      "label": {
+        "ml": "നിര്യാതനായി",
+        "en": "obit"
+      },
+      "link": "#obit"
+    }
+  ],
+  "breakingNews": [
+    {
+      "title": {
+        "ml": "ഗതാഗത നിയമലംഘനം: ഇൻഷുറൻസ് പ്രീമിയം കൂടും",
+        "en": ""
+      }
+    }
+  ],
+  "columnTitles": {
+    "ml": [
+      "പ്രധാന വാർത്തകൾ",
+      "വാർത്തകൾ",
+      "കേരളം • ഇന്ത്യ • ലോകം"
+    ],
+    "en": [
+      "Main News",
+      "News",
+      "Kerala • India • World"
+    ]
+  },
+  "news": [
+    {
+      "id": "001",
+      "type": "lead",
+      "order": 1,
+      "category": {
+        "ml": "പ്രധാന വാർത്ത",
+        "en": "Top Story"
+      },
+      "title": {
+        "ml": "ബി​ഹാ​റി​ൽ കാ​ണാ​താ​യ മ​ല​യാ​ളി വൈ​ദി​ക​ൻ കൊ​ല്ല​പ്പെ​ട്ടു; മൃ​ത​ദേ​ഹം ക​ണ്ടെ​ത്തി",
+        "en": "August 26 Space Day"
+      },
+      "summary": {
+        "ml":"പാ​റ്റ്ന: ബി​ഹാ​റി​ൽ കാ​ണാ​താ​യ മ​ല​യാ​ളി വൈ​ദി​ക​ന്‍റെ മൃ​ത​ദേ​ഹം ക​ണ്ടെ​ത്തി. ക​ഴി​ഞ്ഞ 26 മു​ത​ൽ കാ​ണാ​താ​യി​രു​ന്ന കാ​സ​ർ​ഗോ​ഡ് നെ​ല്ലി​യ​ടു​ക്കം സ്വ​ദേ​ശി ഫാ. ​സി​ബി തോ​മ​സി​ന്‍റെ (56) മൃ​ത​ദേ​ഹ​മാ​ണ് ശ​നി​യാ​ഴ്ച വൈ​കു​ന്നേ​രം ക​ണ്ടെ​ത്തി​യ​ത്. പാ​റ്റ്ന: ബി​ഹാ​റി​ൽ കാ​ണാ​താ​യ മ​ല​യാ​ളി വൈ​ദി​ക​ന്‍റെ മൃ​ത​ദേ​ഹം ക​ണ്ടെ​ത്തി. ക​ഴി​ഞ്ഞ 26 മു​ത​ൽ കാ​ണാ​താ​യി​രു​ന്ന കാ​സ​ർ​ഗോ​ഡ് നെ​ല്ലി​യ​ടു​ക്കം സ്വ​ദേ​ശി ഫാ. ​സി​ബി തോ​മ​സി​ന്‍റെ (56) മൃ​ത​ദേ​ഹ​മാ​ണ് ശ​നി​യാ​ഴ്ച വൈ​കു​ന്നേ​രം ക​ണ്ടെ​ത്തി​യ​ത്. ജ​മു​യി ജി​ല്ല​യി​ലെ ച​ക്കാ​യി​യി​ലെ സേ​ക്ര​ഡ് ഹാ​ർ​ട്ട് മി​ഷ​ൻ സ്കൂ​ൾ വ​ള​പ്പി​ലെ ശു​ചി​മു​റി​യു​ടെ സെ​പ്റ്റി​ക് ടാ​ങ്കി​ൽ​നി​ന്നാ​ണ് മൃ​ത​ദേ​ഹം ക​ണ്ടെ​ത്തി​യ​തെ​ന്ന് പൊ​ലി​സ് പ​റ​ഞ്ഞു.",
+        "en": ""
+      },
+      "image": " images/lead.jpg",
+      "link": ""
+    },
+
+    {
+      "id": "001",
+      "type": "news",
+      "order": 1,
+      "category": {
+        "ml": "പ്രത്യേക ദിനങ്ങൾ",
+        "en": "Special Days"
+      },
+      "title": {
+        "ml": "Today – 2 January 2027",
+        "en": ""
+      },
+      "summary": 
+      
+      {
+        "ml": "<h3>1. Mannam Jayanthi – Kerala, India 🇮🇳</h3><ul><li>Observed every year on 2 January.</li><li>Commemorates the birth anniversary of <b>Mannathu Padmanabhan</b>, born on 2 January 1878 at Perunna, Changanassery, Kerala.</li><li>He founded the <b>Nair Service Society (NSS)</b> in 1914.</li><li>Played an important role in social reform, education and community development in Kerala.</li><li>Participated in the Vaikom Satyagraha and worked towards social equality.</li><li>Awarded the Padma Bhushan in 1966.</li><li>Remembered as a great social reformer and educationist of Kerala.</li></ul>",
+        "2": "<h3>2. World Introvert Day 🌿</h3><ul><li>Observed annually on 2 January.</li><li>Established in 2011 following a proposal by German psychologist Felicitas Heyne.</li><li>Recognises and appreciates people who prefer quieter environments and meaningful personal interactions.</li><li>Encourages understanding of introversion and respect for different personality types.</li><li>Highlights the importance of personal space, reflection and emotional well-being.</li><li>Reminds us that being introverted is a personality trait, not a weakness.</li></ul>",
+        "3": "<h3>3. Berchtold's Day – Switzerland 🇨🇭</h3><ul><li>Celebrated on 2 January in several regions of Switzerland and Liechtenstein.</li><li>Known as <i>Berchtoldstag</i>.</li><li>Associated with traditional gatherings, community celebrations and local customs.</li><li>People meet family and friends and enjoy traditional food and festivities.</li><li>The observance has historical connections with Swiss regional traditions.</li></ul>",
+        "4": "<h3>4. Ancestry Day – Haiti 🇭🇹</h3><ul><li>Observed annually on 2 January in Haiti.</li><li>Honours the ancestors who fought and sacrificed their lives in the struggle for Haitian independence.</li><li>Remembers the courage and determination of those who resisted French colonial rule.</li><li>Celebrates freedom, national identity and the heritage of the Haitian people.</li></ul>",
+        "5": "<h3>5. National Science Fiction Day 🚀</h3><ul><li>Informally celebrated on 2 January, particularly in the United States.</li><li>Coincides with the birthday of renowned science-fiction writer <b>Isaac Asimov</b>, born on 2 January 1920.</li><li>Celebrates science-fiction literature, films and imaginative storytelling.</li><li>Encourages interest in science, technology, space exploration and futuristic ideas.</li></ul>",
+        "6": "<h3>6. Feast of St. Basil the Great ✝️</h3><ul><li>Celebrated on 1 January in many Western Christian traditions and on 1–2 January in some Eastern Christian calendars.</li><li>Honours St. Basil the Great, an influential fourth-century Christian bishop and theologian.</li><li>Remembered for his contributions to Christian theology, monastic life and charitable service.</li><li>His teachings emphasised compassion, generosity and care for the poor.</li></ul>"
+      },      
+      "image": " images/news01.jpg",
+      "link": "https://www.timeanddate.com/holidays/india/new-year-day?utm_source=chatgpt.com"
+    },
+    {
+      "id": "906",
+      "type": "news",
+      "order": 3,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "കുറഞ്ഞ ചിലവില്‍ സായാഹ്ന പത്രത്തില്‍ പരസ്യം ചെയ്യു.",
+        "en": ""
+      },
+      "summary": {
+        "ml": "1. Armed Forces Flag Day 🇮🇳 - First observed in 1949. Honours the courage and sacrifices of the Indian Armed Forces. 2. International Civil Aviation Day ✈️ - Commemorates the Chicago Convention signed on 7 December 1944."
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/advt1.jpg",
+      "link": "https://wa.me/919745397722?text= encodeURIComponent('We will Help you. Semd your requiest here., ')"
+    },
+
+    {
+      "id": "2",
+      "type": "news",
+      "order": 3,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "ക​ല​ണ്ട​ർ വി​വാ​ദം: പി​ണ​റാ​യി വി​ജ​യ​ന്‍റെ ആ​രോ​പ​ണം പ​ച്ച​ക്ക​ള്ള​മെ​ന്ന് മു​ഖ്യ​മ​ന്ത്രി​യു​ടെ ഓ​ഫി​സ്",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തി​രു​വ​ന​ന്ത​പു​രം:</b> സ​ർ​ക്കാ​ർ ക​ല​ണ്ട​റി​ൽ അ​യോ​ധ്യ പു​നഃ​പ്ര​തി​ഷ്ഠ അ​ട​ക്ക​മു​ള്ള​വ ഉ​ൾ​പ്പെ​ടു​ത്തി​യ ഫ​യ​ൽ മു​ഖ്യ​മ​ന്ത്രി ക​ണ്ടു​വെ​ന്ന പ്ര​തി​പ​ക്ഷ നേ​താ​വി​ന്‍റെ ആ​രോ​പ​ണം പ​ച്ച​ക്ക​ള്ള​മാ​ണെ​ന്ന് മു​ഖ്യ​മ​ന്ത്രി​യു​ടെ ഓ​ഫി​സ്. സ​മൂ​ഹ​ത്തി​ൽ തെ​റ്റി​ദ്ധാ​ര​ണ പ​ര​ത്താ​നു​ള്ള വി​ല​കു​റ​ഞ്ഞ രാ​ഷ്ട്രീ​യ ആ​രോ​പ​ണ​മാ​ണ് ഉ​ത്ത​ര​വാ​ദി​ത്ത​പ്പെ​ട്ട സ്ഥാ​ന​ത്തി​രു​ന്ന് കൊ​ണ്ട് പി​ണ​റാ​യി വി​ജ​യ​ൻ ഉ​ന്ന​യി​ച്ച​തെ​ന്നും മു​ഖ്യ​മ​ന്ത്രി​യു​ടെ ഓ​ഫി​സ് പ്ര​തി​ക​രി​ച്ചു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.deepika.com/kerala/all/all/calendar-row-pinarayi-vijayan-s-allegation-an-utter-lie-says-chief-minister-s-office-237582"
+    },
+    
+     {
+      "id": "3",
+      "type": "news",
+      "order": 50,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "യു​ഡി​എ​ഫ് സ​ർ​ക്കാ​രി​ൽ അ​തൃ​പ്തി​യി​ല്ല; മ​ല​ക്കം​മ​റി​ഞ്ഞ് പി.​കെ.​ശ​ശി",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തി​രു​വ​ന​ന്ത​പു​രം:</b> വി.​ഡി.​സ​തീ​ശ​ൻ സ​ർ​ക്കാ​രി​ന്‍റെ പ്ര​വ​ർ​ത്ത​ന​ങ്ങ​ളി​ൽ അ​തൃ​പ്തി​യു​ണ്ടെ​ന്ന ത​ര​ത്തി​ൽ ന​ട​ത്തി​യ പ​രാ​മ​ർ​ശ​ങ്ങ​ളി​ൽ വി​ശ​ദീ​ക​ര​ണ​വു​മാ​യി സി​എം​പി സം​സ്ഥാ​ന സെ​ക്ര​ട്ട​റി പി.​കെ. ശ​ശി. സ​ർ​ക്കാ​രി​ന്‍റെ പ്ര​വ​ർ​ത്ത​ന​ങ്ങ​ളി​ൽ അ​തൃ​പ്തി​യു​ണ്ടെ​ന്ന് താ​ൻ പ​റ​ഞ്ഞി​ട്ടി​ല്ലെ​ന്നും ഭ​ര​ണ​നി​ർ​വ​ഹ​ണ​ത്തി​ൽ കൂ​ടു​ത​ൽ വേ​ഗ​ത വേ​ണ​മെ​ന്നാ​ണ് ആ​വ​ശ്യ​പ്പെ​ട്ട​തെ​ന്നും അ​ദ്ദേ​ഹം വ്യ​ക്ത​മാ​ക്കി. സ​ർ​ക്കാ​രി​ന്‍റെ ശോ​ഭ കെ​ടു​ത്തു​ന്ന നി​ല​പാ​ടു​ക​ൾ ആ​രും സ്വീ​ക​രി​ക്ക​രു​തെ​ന്നും ശ​ശി കൂ​ട്ടി​ച്ചേ​ർ​ത്തു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.deepika.com/kerala/pk-sasi/cmp-state-secretary/cmp-state-secretary-p-k-sasi-issues-clarification-237587"
+    },
+    {
+      "id": "35",
+      "type": "news",
+      "order": 4,
+      "category": {
+        "ml": "ഇന്ത്യ",
+        "en": ""
+      },
+      "title": {
+        "ml": "96-ാം വയസിൽ കോൺഗ്രസിൽനിന്ന് പടിയിറങ്ങി കരൺ സിംഗ്; ശേഷിക്കുന്ന ജീവിതം ഈ വഴിയിൽ"
+      },
+      "summary": {
+        "ml": "<B>ന്യൂഡൽഹി:</b> കോൺഗ്രസിന്റെ പ്രാഥമിക അംഗത്വത്തിൽനിന്ന് രാജിവയ്‌ക്കുന്നതായി മുൻ കേന്ദ്രമന്ത്രി കരൺസിംഗ്. പാർട്ടി അദ്ധ്യക്ഷൻ മല്ലികാർജുൻ ഖാർഗെയ്‌ക്ക് കരൺ സിംഗ് രാജിക്കത്ത് കൈമാറി. തന്റെ രാജിക്ക് പിന്നിൽ രാഷ്‌ട്രീയപരമായ കാരണങ്ങളല്ലെന്ന് അദ്ദേഹം വ്യക്തമാക്കി. ജീവിതത്തിന്റെ ശേഷിക്കുന്ന കാലം ആത്മീയത, എഴുത്ത്, പഠനം, രാജ്യത്തിന്റെ സാംസ്‌കാരിക മൂല്യങ്ങളുടെ സംരക്ഷണം എന്നിവയ്‌ക്കായി മാറ്റിവയ്‌ക്കാനാണ് തീരുമാനമെന്നും അദ്ദേഹം വ്യക്തമാക്കി.",
+        "en": ""
+      },
+      "image": " images/news02.jpg",
+      "link": "https://www.keralakaumudi.com/news-360/national/karan-singh-resigns-congress-96-spirituality-indian-philosophy-1843750"
+    },
+    
+    {
+      "id": "38",
+      "type": "news",
+      "order": 4,
+      "category": {
+        "ml": "ഇന്ത്യ",
+        "en": "india"
+      },
+      "title": {
+        "ml": "പലിശവരുമാനം മാത്രം 728 കോടി; ആസ്തിയിൽ പ്രതിപക്ഷത്തെ ഞെട്ടിച്ച് ബിജെപി,​ കോൺഗ്രസിനേക്കാൾ 16 ഇരട്ടി"
+      },
+      "summary": {
+        "ml": "<B>2025-26 </b>സാമ്പത്തിക വർഷത്തിൽ ബാങ്ക് നിക്ഷേപങ്ങളിൽ നിന്ന് പലിശവരുമാനത്തിൽ നിന്ന് മാത്രം ബിജെപി നേടിയത് 728 കോടി രൂപയാണ്. ഇത് കോൺഗ്രസിന്റെ ആകെ വാർഷിക വരുമാനമായ 547 കോടി രൂപയേക്കാൾ 33 ശതമാനം കൂടുതലാണ്. ലഭിക്കുന്ന സംഭാവനകളിൽ 2024-25 സാമ്പത്തിക വർഷത്തെ അപേക്ഷിച്ച് 60 ശതമാനത്തിന്റെ കുറവുണ്ടായെങ്കിലും ബിജെപിയുടെ സ്ഥിരനിക്ഷേപങ്ങൾ വർദ്ധിച്ചു. 2026 മാർച്ച് 31 ലെ കണക്കുപ്രകാരം ബിജെപിയുടെ ഫിക്സഡ് ഡെപ്പോസിറ്റുകൾ 9,391 കോടി രൂപയിൽ നിന്ന് 10,166 കോടി രൂപയായി ഉയർന്നു. അതേസമയം കോൺഗ്രസിന് ഏകദേശം 109 കോടി രൂപ മാത്രമാണ് സ്ഥിരനിക്ഷേപമായുള്ളത്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.keralakaumudi.com/news-360/national/bjp-total-assets-13587-crore-1843741"
+    },
+
+
+     {
+      "id": "36",
+      "type": "news",
+      "order": 40,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "പിഴവ് സംഭവിച്ചത് ഉദ്യോഗസ്ഥതലത്തിൽ,​ കലണ്ടറിന്റ ഫയൽ കണ്ടിട്ടില്ലെന്ന് മുഖ്യമന്ത്രി വി ഡി സതീശൻ"
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം: </b>സർക്കാർ കലണ്ടരിൽ അയോദ്ധ്യ പുനഃപ്രതിഷ്ഠ അടക്കമുള്ളവ ഉൾപ്പെടുത്തിയ ഫയൽ മുഖ്യമന്ത്രി കണ്ടുവെന്ന പ്രതിപക്ഷ നേതാവിന്റെ ആരോപണം നിഷേധിച്ച് മുഖ്യമന്ത്രിയുടെ ഓഫീസ്. ആരോപണം പച്ചക്കള്ളമാണെന്ന് മുഖ്യമന്ത്രി വി.ഡി. സതീശന്റെ ഓഫീസ് പുറത്തിറക്കിയ പ്രസ്താവനയിൽ വിശദീകരിച്ചു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.keralakaumudi.com/kerala/general/vd-satheesan-calendar-controversy-1843773"
+    },
+
+     {
+      "id": "37",
+      "type": "news",
+      "order": 65,
+      "category": {
+        "ml": "ഇന്ത്യ",
+        "en": "india"
+      },
+      "title": {
+        "ml": "ഐഫോൺ    ഉപയോഗിക്കുന്നവരാണോ? ബാങ്ക്  അക്കൗണ്ടിന്റെ  സുരക്ഷയെ  ബാധിച്ചേക്കാം; അടിയന്തര  മുന്നറിയിപ്പുമായി  എസ്ബിഐ"
+      },
+      "summary": {
+        "ml": "<b>ന്യൂഡൽഹി:</b> ഐഫോൺ, ഐപാഡ്, ആപ്പിൾ വാച്ച് എന്നിവയടക്കം ആപ്പിളിന്റെ വിവിധ ഉപകരണങ്ങൾ ഉപയോഗിക്കുന്നവർക്ക് കേന്ദ്ര സർക്കാരിന് കീഴിലുളള സൈബർ സുരക്ഷാ ഏജൻസിയായ ഇന്ത്യൻ എമർജൻസി റെസ്പോൺസ് ടീം നേരത്തേ മുന്നറിയിപ്പ് നൽകിയിരുന്നു. ഈ പശ്ചാത്തലത്തിൽ ആപ്പിൾ ഉപകരങ്ങൾ ഉപയോഗിക്കുന്ന തങ്ങളുടെ ഉപഭോക്താക്കൾക്ക് മുന്നറിയിപ്പുമായി എത്തിയിരിക്കുകയാണ് എസ്ബിഐ.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.keralakaumudi.com/news-360/national/iphone-users-sbi-bank-security-warning-1843737"
+    },
+    
+   
+    {
+      "id": "4",
+      "type": "news",
+      "order": 5,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "'ഓന്തിനെ  വെല്ലും, തൊട്ടാ  പാക്കലാം' : മുഖ്യമന്ത്രിക്കെതിരെ   പോസ്റ്റുമായി   ലീഗ്   നേതാക്കൾ"
+      },
+      "summary": {
+        "ml": "<b>കോഴിക്കോട്:</b> മുഖ്യമന്ത്രി വിഡി സതീശൻ തീവ്ര ഹിന്ദുത്വ ആശയങ്ങളുടെ ഉടമയായ അഡ്വ. കൃഷ്ണരാജിന്റെ മകന്റെ വിവാഹത്തിൽ പങ്കെടുത്തതിനെച്ചൊല്ലിയുള്ള വിവാദങ്ങൾ അടങ്ങുന്ന ലക്ഷണമില്ല. ഏ​റ്റവും ഒടുവിൽ മുസ്ലിം ലീഗ്, യൂത്ത് ലീഗ് നേതാക്കളാണ് മുഖ്യമന്ത്രിക്കെതിരെ സോഷ്യൽ മീഡിയയിൽ പോസ്​റ്റുകളുമായി രംഗത്തെത്തിയത്. വിഷയത്തിൽ ലീഗിലെ മുതിർന്ന നേതാക്കൾപോലും പരസ്യപ്രതികരണവുമായി മുന്നോട്ടുവരാതിരിക്കുമ്പോഴാണ് യുവ നേതാക്കളുടെ രോഷ പ്രകടനം.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.keralakaumudi.com/kerala/general/muslim-league-leaders-against-kerala-cm-1843742"
+    },
+    {
+      "id": "5",
+      "type": "news",
+      "order": 6,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "കേന്ദ്ര സർക്കാരിൻ്റെ നടപടി സ്വാഭാവിക നീതിയുടെ ലംഘനം; റിപ്പോർട്ടർ ടി വി ഹൈക്കോടതിയിൽ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "'<bകൊച്ചി:</b> ലൈസന്‍സ് റദ്ദാക്കിയ കേന്ദ്ര സര്‍ക്കാരിന്റെ നടപടി സ്വാഭാവിക നീതിയുടെ ലംഘനമെന്ന് റിപ്പോര്‍ട്ടര്‍ ടി വി ഹൈക്കോടതിയിൽ.ലൈസന്‍സ് റദ്ദാക്കുന്നതിനുള്ള നോട്ടീസ് കേന്ദ്ര സര്‍ക്കാര്‍ നല്‍കിയില്ല. ലൈസന്‍സ് പുതുക്കല്‍ അപേക്ഷ പരിഗണിക്കണമെന്ന ഹൈക്കോടതിയുടെ ഉത്തരവ് കേന്ദ്ര സര്‍ക്കാര്‍ പാലിച്ചില്ല. പരാതിക്കാരനായ സാബു എം ജേക്കബിന് വേണ്ടി കേന്ദ്ര സര്‍ക്കാര്‍ രഹസ്യ ഹിയറിംഗ് നടത്തിയെന്നും റിപ്പോര്‍ട്ടര്‍ ടി വി ഹൈക്കോടതിയെ അറിയിച്ചു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.reporterlive.com/topnews/kerala/2027/01/01/reporter-tv-challenges-centre-action-high-court"
+    },
+    {
+      "id": "3",
+      "type": "news",
+      "order": 39,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "'സർക്കാർ കലണ്ടർ വിവാദം; അയോധ്യ പുനഃപ്രതിഷ്ഠാ ദിനം ഉൾപ്പടെ 14 തിരുത്തൽ പേനകൊണ്ട് എഴുതിച്ചു, ബി.അശോകിന്റെ റിപ്പോർട്ടിൽ ഗുരുതര കണ്ടെത്തലുകൾ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം:</b> സർക്കാർ കലണ്ടർ വിവാദത്തിൽ പൊതുഭരണ വകുപ്പ് പ്രിൻസിപ്പൽ സെക്രട്ടറി ബി അശോകിന്റെ ഇടക്കാല അന്വേഷണ റിപ്പോർട്ടിൽ ഗുരുതര കണ്ടെത്തലുകൾ. അയോധ്യ പുനഃപ്രതിഷ്ഠാദിനം ഉൾപ്പടെ 14 തിരുത്തൽ പേന കൊണ്ട് എഴുതിച്ചേർത്തു. ഗൂഢാലോചന നടത്തിയത് മൂന്ന് പേർ ആണെന്നും ബി അശോകിന്റെ റിപ്പോർട്ട്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.twentyfournews.com/2027/01/02/serious-findings-in-b-ashoks-interim-investigation-report-regarding-the-government-calendar-controversy.html"
+    },
+    {
+      "id": "3",
+      "type": "news",
+      "order": 39,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "കലണ്ടര്‍ വിവാദം: പൊതുഭരണ വകുപ്പിലെ മൂന്ന് ഉദ്യോഗസ്ഥര്‍ക്ക് സസ്‌പെന്‍ഷന്‍",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം:</b> കലണ്ടര്‍ വിവാദത്തില്‍ മൂന്ന് ഉദ്യോഗസ്ഥര്‍ക്ക് സസ്‌പെന്‍ഷന്‍. പൊതുഭരണ വകുപ്പ് കോര്‍ഡിനേഷന്‍ വിഭാഗത്തിലെ ഉദ്യോഗസ്ഥര്‍ക്കെതിരെയാണ് നടപടി. പൊതുഭരണ വകുപ്പ് സെക്ഷന്‍ ഓഫീസര്‍ ടി.കെ. സാബു, അസിസ്റ്റന്റ് ടി.എ. അനീഷ്, അഡീഷണല്‍ സെക്രട്ടറി അനില്‍ ജോണി എന്നിവര്‍ക്കെതിരെയാണ് നടപടി.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.twentyfournews.com/2027/01/02/calendar-controversy-three-officials-in-the-general-administration-department-suspended.html"
+    },
+
+    {
+      "id": "10",
+      "type": "news",
+      "order": 7,
+      "category": {
+        "ml": "കേരളം",
+        "en": "keralam"
+      },
+      "title": {
+        "ml": "‘മുഖ്യമന്ത്രിയാണ് കലണ്ടർ ഇറക്കിയത്, സിപിഐഎം അനുഭാവികളെന്ന ആരോപണം രക്ഷപ്പെടാനുള്ള പ്രതിരോധം’: എം.വി. ഗോവിന്ദൻ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം:</b> സർക്കാർ കലണ്ടർ വിവാദത്തിൽ മുഖ്യമന്ത്രിക്കും സർക്കാരിനുമെതിരെ വിമർശനവുമായി സിപിഐഎം സംസ്ഥാന സെക്രട്ടറി എം.വി. ഗോവിന്ദൻ. കലണ്ടർ തയ്യാറാക്കിയത് സിപിഐഎം അനുഭാവികളായ ഉദ്യോഗസ്ഥരാണെന്ന ആരോപണം രക്ഷപ്പെടാൻ മറ്റൊരു പഴുതുമില്ലാത്തതിനാൽ ഉന്നയിക്കുന്ന പ്രതിരോധമാണെന്ന് അദ്ദേഹം പറഞ്ഞു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.twentyfournews.com/2027/01/02/m-v-govindan-on-calendar-controversy-udf.html"
+    },
+
+    {
+      "id": "904",
+      "type": "news",
+      "order": 8,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "Available Online Computer Tutor",
+        "en": "Create your own Websie"
+      },
+      "summary": {
+        "ml": "Experienced Tutor is available for Computer / IT Subjects.<br> Touch me 9745397722",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/onlinetutor.jpg",
+      "link": "https://github.com/bennykavil-hue/bennykavil"
+    },
+    {
+      "id": "42",
+      "type": "news",
+      "order": 11,
+      "category": {
+        "ml": "ലോകം",
+        "en": "world"
+      },
+      "title": {
+           "ml": "റിയാദിൽ മിസൈൽ അവശിഷ്ടങ്ങൾ വീണ് 12 മരണം; ​ഗൾഫ് തുറമുഖങ്ങളിലെ കപ്പലുകൾ പിൻവാങ്ങണമെന്ന് ഇറാന്റെ അന്ത്യശാസനം",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>റിയാദിൽ </b> മിസൈൽ പ്രതിരോധ അവശിഷ്ടങ്ങൾ വീണ് 12 മരണം. 13 പേർക്ക് പരുക്കേറ്റു. ഇറാനിൽ നിന്ന് വിക്ഷേപിച്ച രണ്ട് ബാലിസ്റ്റിക് മിസൈലുകൾ തടയുന്നതിനിടെ ഉണ്ടായ ശകലങ്ങൾ വീണാണ് അപകടം ഉണ്ടായത്. തെക്കൻ റിയാദിലെ ഫർണിച്ചർ, ഗൃഹോപകരണ നിർമ്മാണശാലകളിലായിരുന്നു ആക്രമണം.", 
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.twentyfournews.com/2027/01/02/12-dead-in-riyadh-after-being-struck-by-missile-debris.html"
+    },
+    {
+      "id": "43",
+      "type": "news",
+      "order": 56,
+      "category": {
+        "ml": "ലോകം",
+        "en": "world"
+      },
+      "title": {
+        "ml": "ഇറാൻ ആക്രമണം ; കുവൈറ്റിൽ 3 മരണം",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>ഇറാൻ </b>പ്രത്യാക്രമണത്തിൽ ഗൾഫ് മേഖലയിൽ ആശങ്ക. ഇറാൻ ആക്രമണത്തിൽ കുവൈറ്റിൽ 3 പേർ കൊല്ലപ്പെട്ടു. ഈജിപ്ത് സ്വദേശികളാണ് മരിച്ചതെന്ന് കുവൈറ്റ് പ്രതിരോധ മന്ത്രാലയം അറിയിച്ചു. ആക്രമണത്തിൽ 3 പേർക്ക് പരുക്കേറ്റു. വലിയ തോതിലുള്ള ആശങ്കയാണ് സ്ഥലത്ത് നിലനിൽക്കുന്നത്. യുഎഇയിൽ സ്‌കൂള്‍-ഉന്നത വിദ്യാഭ്യാസ പഠനം ഓണ്‍ലൈനാക്കി." , 
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.twentyfournews.com/2027/01/02/3-egyptians-killed-3-others-injured-in-iranian-attack-on-kuwait.html"
+    },
+
+    {
+      "id": "8",
+      "type": "news",
+      "order": 12,
+      "category": {
+        "ml": "കാലാവസ്ഥ",
+        "en": "weather"
+      },
+      "title": {
+        "ml": "'കേരളത്തിലെ കാലാവസ്ഥ",
+        "en": ""
+      },
+      "summary": {
+        "ml":  "കേരളത്തിൽ നിലവിൽ തെളിഞ്ഞ കാലാവസ്ഥയാണ്. താപനില 27°C (അനുഭവപ്പെടുന്നത് 29°C), ആർദ്രത (humidity) 76%, കാറ്റ് വടക്കുകിഴക്കൻ ദിശയിൽ നിന്ന് മണിക്കൂറിൽ 2 മൈൽ വേഗതയിലും വീശുന്നുണ്ട്. ഇന്ന് (2027 ജനുവരി 2, ശനി) തെളിഞ്ഞ കാലാവസ്ഥ തുടരുമെന്നും ഉയർന്ന താപനില 34°C-ഉം കുറഞ്ഞ താപനില 23°C-ഉം ആയിരിക്കുമെന്നും പ്രവചിക്കപ്പെടുന്നു. മഴയ്ക്കുള്ള സാധ്യത 5% മാത്രമാണ്. വരും ദിവസങ്ങളിൽ തിങ്കളാഴ്ച വരെ തെളിഞ്ഞ കാലാവസ്ഥയായിരിക്കും. തുടർന്ന് ചൊവ്വാഴ്ച നേരിയ മഴയ്ക്കും ബുധൻ, വ്യാഴം ദിവസങ്ങളിൽ ഒറ്റപ്പെട്ട ഇടിമിന്നലോടു കൂടിയ മഴയ്ക്കും സാധ്യതയുണ്ട്.",
+        "en": ""
+      },
+      "image": "" ,
+      "link": ""
+    },
+    {
+      "id": "91",
+      "type": "news",
+      "order": 14,
+      "category": {
+        "ml": "തൊഴിലവസരം",
+        "en": "employment"
+      },
+      "title": {
+        "ml": "കേരള പി. എസ്. സി.",
+        "en": ""
+      },
+      "summary": {
+        "ml": "കേരളത്തിലെ സര്‍ക്കാര്‍, അര്‍ദ്ധ സര്‍ക്കാര്‍, പൊതുമേഖലെ സ്ഥാപനങ്ങളിലേക്ക് വിവിധ തസ്തികകള്‍ക്കേ അപേക്ഷിക്കുവാന്‍ സന്ദര്‍ശിക്കുക. ",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/PSC.png",
+      "link": "https://www.keralapsc.gov.in/home-2"
+    },
+    {
+      "id": "51",
+      "type": "news",
+      "order": 15,
+      "category": {
+        "ml": "കായികം",
+        "en": "sports"
+      },
+      "title": {
+        "ml": "‘സഞ്ജു ലോകകപ്പ് നേടിത്തന്നത് BCCI മറന്നോ'; 2026 RECAP വീഡിയോക്കെതിരെ വിമർശനം",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>‌ബിസിസിഐ </b>പങ്കുവെച്ച ഇയർ എൻഡർ 2026 വീഡിയോയിൽ നിന്ന് മലയാളി താരം സഞ്ജു സാംസണെ ഒഴിവാക്കിയതിൽ വിമർശനവുമായി ആരാധകർ. 2026ലെ ഇന്ത്യൻ ക്രിക്കറ്റ് ടീമിന്റെ കിരീടവിജയങ്ങളും മികച്ച നിമിഷങ്ങളും ഉൾക്കൊള്ളിച്ചുകൊണ്ടുള്ള വീഡിയോയിലാണ്സഞ്ജുവിനെ ഒഴിവാക്കിയത്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.reporterlive.com/sports/cricket/2027/01/01/sanju-samson-missing-bcci-2026-recap-video-fans-slam"
+    },
+    {
+      "id": "52",
+      "type": "news",
+      "order": 45,
+      "category": {
+        "ml": "കായികം",
+        "en": "sports"
+      },
+      "title": {
+        "ml": "ഡബിളാ..ഡബിൾ.!. വനിതാ ഏകദിന ചാമ്പ്യൻഷിപ്പിൽ ഇരട്ട സെഞ്ച്വറിയുമായി വൃന്ദ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>സീനിയർ </b>വനിതാ ഏകദിന ചാമ്പ്യൻഷിപ്പിൽ ഇരട്ട സെഞ്ചുറിയുമായി കർണാടക ബാറ്റർ വൃന്ദ ദിനേശ്. അസമിനെതിരേ 136 പന്തിൽ 201 റൺസുമായി വൃന്ദ പുറത്താവാതെ നിന്നു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.reporterlive.com/sports/cricket/2026/12/31/vrinda-dinesh-double-century-senior-womens-one-day-trophy-karnataka-assam"
+    },
+
+    {
+      "id": "73",
+      "type": "news",
+      "order": 54,
+      "category": {
+        "ml": "കുറ്റകൃത്യം",
+        "en": "crime"
+      },
+      "title": {
+        "ml": "തഞ്ചാവൂരിൽ 15കാരിയെ തട്ടിക്കൊണ്ടുപോയി കൂട്ടബലാത്സംഗം ചെയ്തു; ഇരയായത് സംസാരശേഷിയും കേൾവിശക്തിയും ഇല്ലാത്ത പെൺകുട്ടി",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>ചെന്നൈ ∙ തമിഴ്‌നാട്ടിലെ തഞ്ചാവൂരിൽ ഉത്തർപ്രദേശ് സ്വദേശിനിയായ 15 വയസ്സുകാരിയെ നാലംഗ സംഘം തട്ടിക്കൊണ്ടുപോയി <a href='https://www.manoramaonline.com/topics/crime/gang-rape.html' target='_blank' rel='noopener noreferrer'>കൂട്ടബലാത്സംഗം</a> ചെയ്ത സംഭവം സംസ്ഥാനത്ത് വൻ രാഷ്ട്രീയ വിവാദത്തിനു തിരികൊളുത്തി. സംസാരശേഷിയും കേൾവിശക്തിയും ഇല്ലാത്ത പെൺകുട്ടിയാണ് ക്രൂരമായ പീഡനത്തിന് ഇരയായത്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/news/latest-news/2027/01/01/thanjavur-minor-gang-rape-case-tamil-nadu.html"
+    },
+
+    {
+      "id": "74",
+      "type": "news",
+      "order": 60,
+      "category": {
+        "ml": "കുറ്റകൃത്യം",
+        "en": "crime"
+      },
+      "title": {
+        "ml": "വാതിൽ തുറന്നിട്ട് സർവീസ്; ഡ്രൈവറുടെ ലൈസൻസ് 6 മാസത്തേക്ക് സസ്പെൻഡ് ചെയ്തു, ബസ് കസ്റ്റഡിയിൽ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>കോഴിക്കോട് ∙ വാതിൽ തുറന്നിട്ട് അപകടകരമായി സർവീസ് നടത്തിയ സ്വകാര്യ ബസിനുള്ളിൽ യാത്രക്കാരി കുഞ്ഞുമായി വീണ സംഭവത്തിൽ കർശന നടപടിയുമായി <a href='https://www.manoramaonline.com/topics/judiciary/lawndorder/keralapolice.html' target='_blank' rel='noopener noreferrer'>പൊലീസും</a> . ചീക്കിലോട്–കോഴിക്കോട് റൂട്ടിൽ സർവീസ് നടത്തുന്ന ഫിർദൗസ് ബസ് കാക്കൂർ പൊലീസ് കസ്റ്റഡിയിലെടുത്ത് ഡ്രൈവർക്കെതിരെ കേസെടുത്തു. ഡ്രൈവർ നന്മണ്ട സ്വദേശി ജയരാജിന്റെ ലൈസൻസ് മോട്ടർ വാഹന വകുപ്പ് 6 മാസത്തേക്ക് സസ്പെൻഡ് ചെയ്തു. ബസ് കണ്ടക്ടർ വിനോദിനോട് മോട്ടർ വാഹന വകുപ്പിന്റെ 3 ദിവസത്തെ ക്ലാസിൽ പങ്കെടുക്കാനും നിർദേശം നൽകി." ,
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/news/latest-news/2027/01/01/kozhikode-private-bus-seized-for-operating-with-open-doors.html"
+    },
+
+    {
+      "id": "21",
+      "type": "news",
+      "order": 23,
+      "category": {
+        "ml": "പ്രാദേശികം",
+        "en": "local"
+      },
+      "title": {            
+        "ml":"ക്രിസ്മസ്–ന്യൂ ഇയർ ബംബർ: ഓൺലൈൻ ലോട്ടറി വിൽപ്പനയും തട്ടിപ്പുകളും തടയാൻ നിരീക്ഷണം ശക്തം ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം </B>∙ ക്രിസ്മസ്–ന്യൂ ഇയർ ബംബർ ഭാഗ്യക്കുറിയുടെ വിൽപ്പന പുരോഗമിക്കുന്ന സാഹചര്യത്തിൽ, സോഷ്യൽ മീഡിയ ഉൾപ്പെടെയുള്ള ഓൺലൈൻ പ്ലാറ്റ്‌ഫോമുകൾ വഴിയുള്ള അനധികൃത ലോട്ടറി ടിക്കറ്റ് വിൽപ്പനയും വ്യാജ ടിക്കറ്റുകളും സന്ദേശങ്ങളും ഉപയോഗിച്ചുള്ള തട്ടിപ്പുകളും തടയാൻ കേരള സംസ്ഥാന ഭാഗ്യക്കുറി വകുപ്പിന്റെ വിജിലൻസ് ആൻഡ് മോണിറ്ററിങ് സംവിധാനം ശക്തമാക്കി. ഇതിനായി ജില്ലാ, സംസ്ഥാന തലങ്ങളിലുള്ള നിരീക്ഷണ സെല്ലുകളുടെ പ്രവർത്തനം ഊർജിതമാക്കിയതായി ഭാഗ്യക്കുറി വകുപ്പ് ഡയറക്ടർ കെ. ഇമ്പശേഖർ അറിയിച്ചു.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/district-news/thiruvananthapuram/2027/01/02/kerala-lottery-online-fraud-vigilance-christmas-bumper.html"
+    },
+    {
+       "id": "22",
+      "type": "news",
+      "order": 36,
+      "category": {
+        "ml": "പ്രാദേശികം",
+        "en": "local"
+      },
+      "title": {            
+        "ml": "ബ്രേക്ക് നഷ്ടപ്പെട്ടു; ഓടുന്ന കെഎസ്ആർടിസി ബസിൽനിന്ന് ചാടിയിറങ്ങി ചക്രത്തിന് കല്ലുവച്ച് വനിതാ കണ്ടക്ടർ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം </B>∙ ക്രിസ്മസ്–ന്യൂ ഇയർ ബംബർ ഭാഗ്യക്കുറിയുടെ വിൽപ്പന പുരോഗമിക്കുന്ന സാഹചര്യത്തിൽ, സോഷ്യൽ മീഡിയ ഉൾപ്പെടെയുള്ള ഓൺലൈൻ പ്ലാറ്റ്‌ഫോമുകൾ വഴിയുള്ള അനധികൃത ലോട്ടറി ടിക്കറ്റ് വിൽപ്പനയും വ്യാജ ടിക്കറ്റുകളും സന്ദേശങ്ങളും ഉപയോഗിച്ചുള്ള തട്ടിപ്പുകളും തടയാൻ കേരള സംസ്ഥാന ഭാഗ്യക്കുറി വകുപ്പിന്റെ വിജിലൻസ് ആൻഡ് മോണിറ്ററിങ് സംവിധാനം ശക്തമാക്കി. ഇതിനായി ജില്ലാ, സംസ്ഥാന തലങ്ങളിലുള്ള നിരീക്ഷണ സെല്ലുകളുടെ പ്രവർത്തനം ഊർജിതമാക്കിയതായി ഭാഗ്യക്കുറി വകുപ്പ് ഡയറക്ടർ കെ. ഇമ്പശേഖർ അറിയിച്ചു.",
+        "en": " "
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/district-news/thiruvananthapuram/2027/01/02/ksrtc-conductor-pinky-saves-60-passengers-brake-failure.html"
+    },
+    {
+       "id": "23",
+      "type": "news",
+      "order": 36,
+      "category": {
+        "ml": "പ്രാദേശികം",
+        "en": "local"
+      },
+      "title": {            
+        "ml": "മുഖ്യമന്ത്രി രണ്ടു തവണ ഫയല്‍ കണ്ടു; നാഗ്പുരുമായി ഹോട്ട്‌ലൈന്‍ ബന്ധം: പിണറായി വിജയന്‍ ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<b>തിരുവനന്തപുരം∙ കലണ്ടര്‍ വിഷയത്തില്‍ മുഖ്യമന്ത്രിയെയും മുഖ്യമന്ത്രിയുടെ ഓഫിസിനെയും കുറ്റപ്പെടുത്തി പ്രതിപക്ഷ നേതാവ് <a href='https://www.manoramaonline.com/topics/politics/leaders/pinarayivijayan.html' target='_blank' rel='noopener noreferrer'>പിണറായി വിജയന്‍</a>. മുഖ്യമന്ത്രി ഒന്നിലധികം തവണ ഫയല്‍ കണ്ടിട്ടുണ്ട്. പിന്നീടാണ് അംഗീകാരം നല്‍കിയത്. ഒക്‌ടോബര്‍ 1, 15 തീയതികളിലാണ് മുഖ്യമന്ത്രി ഫയല്‍ കണ്ടത്. വിവാദ മാറ്റങ്ങളുടെ പൂര്‍ണമായ ഉത്തരവാദിത്തം <a href='`https://www.manoramaonline.com/topics/politics/leaders/vdsatheesan.html'` target='`_blank'` rel='`noopener noreferrer'`>മുഖ്യമന്ത്രിക്കാണ്</a>. അയോധ്യ പുനപ്രതിഷ്ഠയ്ക്കു പുറമേ പി.മാധവന്റെ ജന്മദിനവും കലണ്ടറില്‍ ഉള്‍പ്പെടുത്തി. പൊതുരംഗത്തു പ്രവര്‍ത്തിക്കുന്ന ആരും വലിയതോതില്‍ കേള്‍ക്കാത്ത പേരാണ് പി.മാധവന്റേത്. ആര്‍എസ്എസ് ശാഖ കേരളത്തില്‍ തുടങ്ങിയത് അദ്ദേഹമാണെന്നും പിണറായി വിജയൻ പറഞ്ഞു.&nbsp;",
+        "en": " "
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/news/latest-news/2027/01/02/cm-file-review-twice-government-hotline-rss-nagpur-calender-vd-satheesan-pinarayi-vijayan.html"
+    },
+
+   {
+      "id": "81",
+      "type": "news",
+      "order": 26,
+      "category": {
+        "ml": "ടെക്നോളജി",
+        "en": "technology"
+      },
+      "title": {
+        "ml": "മണിക്കൂറിൽ 200 വരെ ഉൽക്കകൾ കാണാം, പുതുവർഷത്തെ വരവേൽക്കാൻ ആകാശ വിസ്മയം; ആകാശനിരീക്ഷകർക്ക് അപൂർവ കാഴ്ചകൾ ഇങ്ങനെ"
+      },
+      "summary": {
+        "ml": "പുതുവർഷത്തെ വരവേൽക്കാൻ ആകാശത്ത് വിസ്മയക്കാഴ്ചയൊരുങ്ങുന്നു. 2027 ജനുവരി ആദ്യവാരത്തിൽ സജീവമാകുന്ന ക്വാഡ്രാന്റിഡ്‌സ് (Quadrantids) ഉൽക്കാവർഷമാണ് ആകാശനിരീക്ഷകർക്ക് അപൂർവ കാഴ്ചയൊരുക്കുന്നത്. സാധാരണ ഉൽക്കകളേക്കാൾ തിളക്കമേറിയ ഫയർബോളുകൾ പ്രധാന ആകർഷണമായിരിക്കും. അനുയോജ്യമായ കാലാവസ്ഥയിലും നിരീക്ഷണ സാഹചര്യങ്ങളിലും മണിക്കൂറിൽ 60 മുതൽ 200 വരെ ഉൽക്കകൾ കാണാൻ കഴിയുമെന്നാണ് പ്രതീക്ഷ.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/news/latest-news/2027/01/02/cm-file-review-twice-government-hotline-rss-nagpur-calender-vd-satheesan-pinarayi-vijayan.html"
+    },  
+    {
+      "id": "82",
+      "type": "news",
+      "order": 58,
+      "category": {
+        "ml": "ടെക്നോളജി",
+        "en": "technology"
+      },
+      "title": {
+        "ml": "ഹൃദയത്തിന് പകരം 27! ഗൂഗിളിൽ ന്യൂ ഇയർ ഡൂഡിൽ, മെറ്റയ്ക്കും വേറിട്ട ആഘോഷം; ആകാശത്തുനിന്ന് കണ്ടു 2027ന്റെ പിറവി"
+      },
+      "summary": {
+        "ml": "<b>പുതുവർഷത്തിന്റെ </b>ആദ്യ ദിനമായ ജനുവരി ഒന്നിന് ലോകം 2027നെ വരവേൽക്കുമ്പോൾ സമൂഹമാധ്യമങ്ങളിലും ആഘോഷത്തിന്റെ പുതുമകൾ. ആശംസകൾ പങ്കുവയ്ക്കുന്നതിനും ചിത്രങ്ങളും വിഡിയോകളും പോസ്റ്റ് ചെയ്യുന്നതിനുമപ്പുറം, ഉപയോക്താക്കളെ കൗതുകത്തിലാക്കുന്ന പ്രത്യേക ഡിസൈനുകളും ഡിജിറ്റൽ ആഘോഷങ്ങളുമായി പ്രമുഖ ടെക് കമ്പനികളും രംഗത്തെത്തിയിരിക്കുകയാണ്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/technology/technology-news/2027/01/01/x-google-meta-new-year-2027-digital-celebrations.html"
+    },  
+    {
+      "id": "83",
+      "type": "news",
+      "order": 59,
+      "category": {
+        "ml": "ടെക്നോളജി",
+        "en": "technology"
+      },
+      "title": {
+        "ml": "ഒരു സ്വൈപ്പിൽ തുടങ്ങുന്ന ബന്ധം, അവസാനം പണവും മാനവും പോകും; ഈ സൗഹൃദം സൂക്ഷിക്കുക!, കുടുങ്ങിയവർ നിരവധി"
+      },
+      "summary": {
+        "ml": "<b>ഒരു സ്വൈപ്പ്. പിന്നാലെ ഒരു ഹായ്. കുറച്ച് ചാറ്റുകൾ. വിശേഷങ്ങൾ പങ്കുവയ്ക്കുന്നു. സംസാരിക്കാൻ ഒരാളെ കിട്ടിയ സന്തോഷത്തിൽ പതിയെ വിശ്വാസവും വളരുന്നു. ഒടുവിൽ നേരിൽ കാണാമെന്ന് തീരുമാനിക്കുന്നു. പക്ഷേ അവിടെ കാത്തിരിക്കുന്നത് സൗഹൃദമല്ല, ചിലപ്പോൾ കവർച്ചയും മർദനവും ബ്ലാക്ക്‌മെയിലിങ്ങും അടങ്ങിയ ഒരു ക്രിമിനൽ സംഘമായിരിക്കും. ഡേറ്റിങ് ആപ്പുകളിലെ പരിചയങ്ങൾ ഉപയോഗിച്ച് ആളുകളെ കെണിയിൽപ്പെടുത്തുന്ന കുറ്റവാളികളുടെ രീതിയാണിത്.",
+        "en": ""
+      },
+      "image": "",
+      "link": "https://www.manoramaonline.com/technology/technology-news/2026/12/31/lucknow-dating-app-gang-arrested-blackmail-extortion.html"
+    },  
+   
+    {
+      "id": "101",
+      "type": "news",
+      "order": 23,
+      "category": {
+        "ml": "പൊതുവിജ്ഞാനം",
+        "en": "GK"
+      },
+      "title": {
+        "ml":"G20",
+        "en": ""
+      },
+      "summary": 
+      {
+        "ml":"<b>The Group of 20 (G20)</b> is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU).[2][3] It works to address major issues related to the global economy, such as international financial stability, climate change mitigation and sustainable development, through annual meetings of heads of state and heads of government.[4]"
+      },
+      "image": "",
+      "link": "https://en.wikipedia.org/wiki/G20"
+    },
+    {
+      "id": "92",
+      "type": "news",
+      "order": 25,
+      "category": {
+        "ml": "തൊഴിലവസരം",
+        "en": "employment"
+      },
+      "title": {
+        "ml": "Kerala High Court Assistant",
+        "en": ""
+      },
+      "summary": {
+        "ml": "Recruitment Portal of High Court of Kerala is an exclusive portal to conduct recruitments to various posts in the High Court of Kerala and examinations like The Kerala State Higher Judicial Service Examination and The Kerala Judicial Service Examination. Candidates who desires to apply for the recruitments conducted through the portal should complete a ‘One Time Registration’ to file their application. Also Candidates who have not applied through the Portal on or after 01.02.2024 must complete the ‘One Time Registration’ before filing their application.",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/highcourt.png",
+      "link": "https://hckrecruitment.keralacourts.in/hckrecruitment/"
+    },
+    
+    {
+      "id": "019",
+      "type": "news",
+      "order": 61,
+      "category": {
+        "ml": "ബിസിനസ്",
+        "en": "business"
+      },
+      "title": {
+        "ml": "ഇന്നത്തെ ഓഹരി വിപണി",
+        "en": "Business news"
+      },
+      "summary": {
+        "ml": "<a href='https://www.bseindia.com/'>ബി.എസ്. ഇ സെന്‍സെക്സ് :82,154.55<span style='color:red;'>▼  −94.64 (- 0.12%) </span> ഇന്ന് </a><br><a href='https://www.nseindia.com/market-data/live-market-indices'> എൻ.എസ്.ഇ നിഫ്റ്റി :<span style='color:red;'> 25,275.50  -34.40  ▼  (- 0.14%)</span> </a> ",
+        "en": "Short news summary."
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/sharemarket.png",
+      "link": ""
+    },
+    {
+      "id": "020",
+      "type": "news",
+      "order": 62,
+      "category": {
+        "ml": "'സ്വർണ്ണം, വെള്ളി നിരക്കുകള്‍",
+        "en": "business"
+      },
+      "title": {
+        "ml": "'‍സ്വർണ്ണം, വെള്ളി നിരക്കുകള്‍",
+        "en": "Business news"
+      },
+      "summary": {
+        "ml": "<b> സ്വര്‍ണ്ണം  22K ഗ്രാമിന്  <span style='color:green;'> ₹11,590 ₹ + 55 ▼ )   </span>) <br> വെള്ളി ഗ്രാമിന്  (<span style='color:red;'>▼ ₹ 160 ( ₹  ) </span> ) </b>",
+        "en": "Short news summary."
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/goldsilver.png",
+      "link": "https://bullions.co.in/location/thiruvananthapuram/"
+    },
+    {
+      "id": "900",
+      "type": "news",
+      "order": 19,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "ഇ-സേവനങ്ങള്‍ ഇനി വിരല്‍ തുമ്പില്‍ ",
+        "en": ""
+      },
+      "summary": {
+        "ml": "വരി നില്‍ക്കേണ്ട, യാത്ര ചെയ്യേണ്ട, സമയ പരിധിയില്ല, കലാവസ്ഥ ഭീഷണിയൊന്നുമില്ലാതെ, ഏതൊരു ഇ-സേവനങ്ങളും നിങ്ങളുടെ വിരല്‍തുമ്പല്‍ലഭ്യമാക്കു്ന്നു. ബന്ധപ്പെടുക. <a href='tel:919745397722'><b> 9745397722 </b></a>",
+        "en": ""
+      },
+      "image": "https://geocities.ws/e-paper/images/e-services.jpg",
+      "link": "https://onlineserviceshub.in/e-district/"
+    },
+    {
+      "id": "901",
+      "type": "news",
+      "order": 9,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "വെബ് ഡിസൈനര്‍ & ട്രെയിനര്‍.",
+        "en": "Freelance Web Designer & Coach"
+      },
+      "summary": {
+        "ml": "വെബ് ഡിസൈനര്‍ & ട്രെയിനര്‍. ബന്ധപ്പെടുക <a href='tel:919745397722'>9745397722</a>",
+        "en": ""
+      },
+      "image": "https://geocities.ws/e-paper/images/freelance.png",
+      "link": "https://geocities.ws/bennykavil/"
+    },
+    {
+      "id": "903",
+      "type": "news",
+      "order": 29,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "സായഹ്ന വാർത്തകള്‍",
+        "en": "Freelance Web Designer & Coach"
+      },
+      "summary": {
+        "ml": "നിങ്ങളുടെ മൊബൈലില്‍ ലഭിക്കുവാന്‍ ഈ ലിങ്ക് ഉപയോഗിക്കുക.",
+        "en": ""
+      },
+      "image": "https://geocities.ws/e-paper/images/logo.png",
+      "link": "https://chat.whatsapp.com/BGfdihgMvERAhCezlxYanF?s=cl&p=a&ilr=1"
+    },
+    {
+      "id": "904",
+      "type": "news",
+      "order": 29,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "Are you trapped in Computer / IT issues?",
+        "en": ""
+      },
+      "summary": {
+        "ml": "",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/Computer_IT_Trouble_350x50.gif",
+      "link": "https://wa.me/919745397722?text= encodeURIComponent('May I Help you? Describe your issue, ')"
+    },
+    {
+      "id": "904",
+      "type": "news",
+      "order": 30,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "Online services in your Finger Tips",
+        "en": ""
+      },
+      "summary": {
+        "ml": "No queue / No Travel",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/noqueue.gif",
+      "link": "https://onlineserviceshub.in/"
+    },
+    {
+      "id": "905",
+      "type": "news",
+      "order": 30,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "കുറഞ്ഞ ചിലവില്‍ സായാഹ്ന പത്രത്തില്‍ പരസ്യം ചെയ്യു.",
+        "en": ""
+      },
+      "summary": {
+        "ml": "കുറഞ്ഞ ചിലവില്‍ സായാഹ്ന പത്രത്തിലൂടെ നിങ്ങളുടെ സേവനങ്ങള്‍, ബിസിനസ്, ആഘോഷങ്ങള്‍, അറിയിപ്പുകള്‍,.......പരസ്യം ചെയ്യുവാനുള്ള സാഹചര്യം.",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/advt1.jpg",
+      "link": "https://wa.me/919745397722?text= encodeURIComponent('We will Help you. Semd your requiest here., ')"
+    },
+    {
+      "id": "908",
+      "type": "news",
+      "order": 30,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "ഉപകാര സ്മരണ.",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<span style='color:red; fornt-weight:bold;'>വിശുദ്ധ യൂദാസ്ലീഹായുടെ നൊവേന.</span><br> മിശിഹായുടെ സ്നേഹിതനും വിശ്വസ്തദാസനുമായ വി. യൂദാശ്ലീഹായേ, ഏറ്റവും കഷ്ടപ്പെടുന്ന എനിക്കുവേണ്ടി അപേക്ഷിക്കണമേ. യാതൊരു സഹായവും ഫലസിദ്ധിയുമില്ലാതെ വരുന്ന സന്ദര്‍ഭത്തില്‍ ഏറ്റവും ത്വരിതവും, ഗോചരവുമായ സഹായം ചെയ്യുന്നതിന് അങ്ങേക്ക് വിശേഷവിധിയായാി കിട്ടിയിരിക്കുന്ന അനുഗ്രഹത്തെ അങ്ങ് ഉപയോഗിക്കണമെ. എന്‍റെ എല്ലാ ആവശ്യങ്ങളിലും വിശിഷ്യ(ആവശ്യം പറയുക) അങ്ങേ സഹായം ഞാനപേക്ഷിക്കുന്നു. ഭാഗ്യപ്പെട്ട യൂദാസ്ലീഹായേ, അങ്ങേ ഈ അനുഗ്രഹത്തെ ഞാന്‍ സദാ ഓര്‍ക്കുമെന്നും അങ്ങേ സ്തുതികളെ ലോകത്തെങ്ങും അറിയിക്കുമെന്നും ഞാന്‍ വാഗ്ദാനം ചെയ്യുന്നു. <b>ആമ്മേന്‍</b>",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/stjude.jpg",
+      "link": ""
+    },
+
+    {
+      "id": "999",
+      "type": "news",
+      "order": 32,
+      "category": {
+        "ml": "നിര്യാതനായി",
+        "en": "obit"
+      },
+      "title": {
+        "ml": "",
+        "en": ""
+      },
+      "summary": {
+        "ml": "",
+        "en": ""
+      },
+      "image":"",
+      "link": ""
+    },
+    {
+      "id": "950",
+      "type": "news",
+      "order": 32,
+      "category": {
+        "ml": "ന്യൂസ്",
+        "en": "paper"
+      },
+      "title": {
+        "ml": "<b>📰</b> പ്രമുഖ പത്രങ്ങളിലൂടെ..................",
+        "en": ""
+      },
+      "summary": {
+        "ml": "<ul><li><a href='https://keralakaumudi.com/' target='_blank'>കേരള കൌമുദി</a> </li><li> <a href='https://www.mathrubhumi.com/' target='_blank'>മാതൃഭൂമി</a> </li><li> <a href='https://www.deepika.com/' target='_blank'>ദീപിക</a></li><li><a href='https://www.manoramaonline.com/' target='_blank'>മലയാള മനോരമ</a></li></ul><br>🌐 Web Sites.<br><ul><li><a href='https://www.reporterlive.com/' target='_blank'> റിപ്പോര്‍ട്ടര്‍ ടി.വി.</a> </li><li><a href='https://www.asianetnews.com/' target='_blank'> ഏഷ്യനെറ്റ് ന്യൂസ് </a> </li><li><a href='https://www.twentyfournews.com/' target='_blank'> ട്വിന്‍റി ഫോര്‍ ന്യൂസ് </a> </li></li><li><a href='https://www.mangalam.com/' target='_blank'> മംഗളം</a> </li>  </ul>",
+        "en": ""
+      },
+      "image": "",
+      "link": ""
+    },
+
+    {
+      "id": "907",
+      "type": "news",
+      "order": 31,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "സുര്യനു കീഴില്‍ ഏതൊരു ഓണ്‍ലൈന്‍ സേവനങ്ങള്‍ക്കും.",
+        "en": "Create your own Websie"
+      },
+      "summary": {
+        "ml": "ഞങ്ങളെ ബന്ധപ്പെടുക. Experienced Professionals since 1986.",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/anyservices.jpeg",
+      "link": "https://onlineserviceshub.in/"
+    },
+    {
+      "id": "907",
+      "type": "news",
+      "order": 31,
+      "category": {
+        "ml": "ആശംസകള്‍",
+        "en": "gret"
+      },
+      "title": {
+        "ml": "",
+        "en": ""
+      },
+      "summary": {
+        "ml": "",
+        "en": ""
+      },
+      "image": "",
+      "link": ""
+    },
+
+    {
+      "id": "905",
+      "type": "news",
+      "order": 31,
+      "category": {
+        "ml": "പരസ്യം",
+        "en": "Advertisement"
+      },
+      "title": {
+        "ml": "സ്വന്തം വെബ് സൈറ്റ് നിർമ്മിക്കുക.",
+        "en": "Create your own Websie"
+      },
+      "summary": {
+        "ml": "99.00 രൂപക്ക് സ്വന്തം വെബ് സൈറ്റ് ഉണ്ടാക്കുക. ",
+        "en": ""
+      },
+      "image": "https://bennykavil-hue.github.io/Eveningpaper/images/learnhtml.jpg",
+      "link": "https://onlineserviceshub.in/"
+    }
+  ]
+}
